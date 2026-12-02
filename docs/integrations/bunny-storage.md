@@ -3,7 +3,7 @@ title: How to store course files in Bunny.net Storage
 description: "Attach course files in RootWright LMS Pro from a Bunny.net storage zone: enter the storage zone name, zone access key and region, optionally add a CDN hostname, then switch the driver on."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-02
+last_verified: 2026-12-02
 ---
 
 # How to store course files in Bunny.net Storage
@@ -48,7 +48,7 @@ Do not enter the storage endpoint that Bunny shows, such as `storage.bunnycdn.co
 
 ![The File storage screen with three storage providers, all not configured](/images/integrations/file-storage-01-providers.jpg)
 
-*Settings → Integrations → Video & storage → File storage. Each card shows **Not configured** until its settings are saved.*
+*Settings → Integrations → Video & storage → File storage. Each card shows **Not configured** and a **Set up** button until its settings are saved.*
 
 ## Attach a file to a lesson
 

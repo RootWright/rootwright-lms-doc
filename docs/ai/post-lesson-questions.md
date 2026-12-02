@@ -3,7 +3,7 @@ title: AI-written recall questions in RootWright LMS
 description: "How RootWright LMS Pro writes recall questions for each lesson when it generates a course, where they appear for learners, and how to add or turn off recall."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # AI-written recall questions in RootWright LMS
@@ -26,7 +26,7 @@ Open the lesson in the lesson builder and scroll to the **Recall** section. Edit
 
 ## Turn recall off for a course
 
-In the course builder, open **Details** and find the **Learning** section. Switch off **Recall**. The switch reads: "What learners meet in this course comes back in their daily recall. Turn off for a course that is not meant to be memorised."
+In the course builder, click **Launch** and find **Recall** under **Optional extras**. It reads **On · comes back in daily recall** while it is on. Open it and switch off **Recall**. The switch reads: "What learners meet in this course comes back in their daily recall. Turn off for a course that is not meant to be memorised."
 
 ## What learners are asked after a lesson
 

@@ -3,7 +3,7 @@ title: How students get and verify certificates in RootWright LMS
 description: "Where students find their RootWright LMS certificates, how to print or save them as PDF, how badges are shared, and how anyone verifies a certificate code."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How students get and verify certificates in RootWright LMS
@@ -25,21 +25,21 @@ The completion window shows one of two messages:
 
 Students open **Achievements** from their dashboard. The dashboard also shows a **Certificates** count.
 
-Each completed course has a card with the grade and the completion date. Once the certificate is issued, the card also shows the **Verification code**. The main button shows one of these:
+The page lists "Courses you have finished and the certificates that came with them", with a count such as **1 completed**. Each finished course has a card with the completion date, the grade, the student's own rating, and **Submit Review** or **Update Review**. The left of the card shows the certificate, or a placeholder until it is issued. Once the certificate is issued, the card also shows the **Verification code** and **View Certificate**.
 
-| On the card | Meaning |
+| Status on the card | Meaning |
 |---|---|
-| **View Certificate** | The certificate is issued. |
-| **Certificate Pending** | It is waiting, for example for [sign-off](/certificates/certificate-signoff). |
-| **Issued by your instructor** | The course awards certificates by hand. |
-| **Certificate requirements not met yet** | The [certificate criteria](/certificates/conditional-certificates) are not met. |
-| **Revoked** | The certificate was withdrawn. |
+| **Certificate issued** | The certificate is issued. **View Certificate** opens it. |
+| **Certificate pending** | It is on its way, for example waiting for [sign-off](/certificates/certificate-signoff). The placeholder reads "Certificate on its way. It appears here once it is issued". |
+| **Issued by your instructor** | The course awards certificates by hand: "Your instructor issues this certificate by hand". |
+| **Certificate requirements not met yet** | The [certificate criteria](/certificates/conditional-certificates) are not met. The placeholder reads "No certificate yet". |
+| **Revoked** | The certificate was withdrawn, with the date it was revoked. |
 
 With no finished courses, the page reads "No achievements yet. Finish a course and it will appear here, along with its certificate."
 
-![The Achievements page with one completed course](/images/certificates/student-02-achievements.jpg)
+![The Achievements page with one completed course and its certificate pending](/images/certificates/student-02-achievements.jpg)
 
-*Achievements, for a student who finished a course whose certificate criteria are not met. **Submit Review** asks them to rate the course.*
+*Achievements, for a demo student whose certificate is still on its way.*
 
 ## Save a certificate as PDF
 
@@ -69,7 +69,7 @@ The **Verify a certificate** page lives at `/verify-certificate` by default. It 
 
 ![The Verify a certificate page with the code field](/images/certificates/verify-01-form.jpg)
 
-*The **Verify a certificate** page. Its look follows the front-end design chosen under **Settings → Site & pages**.*
+*The **Verify a certificate** page: "Enter the code printed on the certificate. It looks like ABCD-EFGH-JKLM." Its look follows the front-end design chosen under **Settings → Site & pages**.*
 
 The page shows one of these results:
 

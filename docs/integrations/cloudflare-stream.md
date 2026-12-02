@@ -3,7 +3,7 @@ title: How to connect Cloudflare Stream in RootWright LMS
 description: "Connect Cloudflare Stream to RootWright LMS Pro: enter the account ID, a Stream API token and the customer subdomain, switch the provider on, then upload lesson videos."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-02
+last_verified: 2026-12-02
 ---
 
 # How to connect Cloudflare Stream in RootWright LMS
@@ -43,7 +43,7 @@ Cloudflare Stream is a video provider in RootWright LMS Pro.
 
 ![The Stream providers screen with Cloudflare Stream configured and switched on](/images/integrations/video-storage-02-providers.jpg)
 
-*Settings → Integrations → Video & storage. The Cloudflare Stream card shows **Configured** once the settings are saved. Switch it on to use it.*
+*Settings → Integrations → Video & storage. The Cloudflare Stream card, in the middle, shows **Configured** once the settings are saved. Switch it on to use it, and click **Edit** to change the settings.*
 
 The settings form has no **Test connection** button. To check the setup, upload a short test video in a lesson.
 

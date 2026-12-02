@@ -3,12 +3,12 @@ title: Site & pages settings in RootWright LMS
 description: "Set your school identity, support email and dashboard logo, choose the WordPress page for each LMS screen, and pick the front-end design in RootWright LMS."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # Site & pages settings in RootWright LMS
 
-**Settings → Site & pages** sets how your school introduces itself, which WordPress pages the catalogue, dashboard and account screens live on, and how those pages look. Changes save as you make them, and the header shows **All changes saved**.
+**Settings → Site & pages** in RootWright LMS sets how your school introduces itself, which WordPress pages the catalogue, dashboard and account screens live on, and how those pages look. Changes save as you make them, and the header shows **All changes saved**.
 
 ## Identity
 
@@ -50,7 +50,7 @@ Changing a page rebuilds the links by itself on the next page load. There is not
 
 ### Use the plugin's own sign-in screens
 
-Switch on **Use the plugin's own sign-in and registration screens** to send `wp-login.php` and every login, registration and lost-password link to the pages above. It stands down by itself if the sign-in page is ever missing, so you can't be locked out.
+Switch on **Use the plugin's own sign-in and registration screens** to send `wp-login.php` and every login, registration and lost-password link to the pages above. It stands down by itself if the sign-in page is ever missing, so you can't be locked out. While it is on, the row reads "On — wp-login.php redirects to /sign-in".
 
 ## Front-end design
 
@@ -67,6 +67,8 @@ The look of the course catalogue, course pages, profile directories and certific
 | **Grove** | Clean, with compact cards, side filters and tabs. |
 
 A block can override the design in its own **Styles** tab.
+
+At the bottom of the page, **Also in this area** links to [Currency & locale](/settings/currency-and-locale) and [Search & AI visibility](/settings/search-and-ai-visibility), each with its current value.
 
 ## Related
 

@@ -3,12 +3,12 @@ title: AI settings in RootWright LMS
 description: "Every AI setting in RootWright LMS Pro: spending limits, automations that mark work and nudge students, AI course covers, editable prompts, and the monthly usage report."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # AI settings in RootWright LMS
 
-All AI settings in RootWright LMS Pro are under **Settings → Integrations → AI**. The sidebar lists seven sections: **Connection**, **Cost & load**, **Automations**, **Images**, **Prompts**, **Usage this month** and **Agent access**. Changes save on their own, and the page says "All changes saved".
+All AI settings in RootWright LMS Pro are under **Settings → Integrations → AI**. The page lists seven sections: **Connection**, **Cost & load**, **Automations**, **Images**, **Prompts**, **Usage this month** and **Agent access**. When you change a setting, a bar at the bottom counts the unsaved changes. Click **Save changes**, or **Discard** to undo them. The header then reads "All changes saved".
 
 ::: pro
 AI features need RootWright LMS Pro and a connected provider.
@@ -17,12 +17,33 @@ AI features need RootWright LMS Pro and a connected provider.
 | Section | What it covers | Page |
 |---|---|---|
 | **Connection** | Provider, API key, model, model per feature. | [Connect your AI provider](/ai/connect-ai-provider) |
-| **Cost & load** | Monthly token budget, per-person limits, how many jobs run at once, thinking. | [Host limits and Cost & load](/help/troubleshooting#make-each-step-shorter) |
+| **Cost & load** | Whether instructors may use AI, pausing all AI, monthly token budget, per-person limits, how many jobs run at once, thinking. | Below |
 | **Automations** | AI work that runs without anyone pressing a button. | Below |
 | **Images** | AI course covers. | Below |
 | **Prompts** | The instructions each AI feature starts from. | Below |
 | **Usage this month** | What AI spent, by feature, model and person. | Below |
 | **Agent access** | Let Claude or another MCP client work with your courses. | [Agent access](/ai/agent-access) |
+
+## Cost & load
+
+**Cost & load** decides who may spend the site's AI key, what AI may spend, and how hard it may push your server.
+
+![The Cost & load section with Let instructors use AI switched on](/images/ai/ai-settings-05-cost-and-load.jpg)
+
+*Settings → Integrations → AI → Cost & load. After switching on **Let instructors use AI**, click **Save changes**.*
+
+| Setting | What it does | Default |
+|---|---|---|
+| **Let instructors use AI** | Off: only administrators can generate courses, covers and marks, or use AI chat. On: instructors can too, and every request they make is paid for with this site's AI key. Turn it off for one role with the **Use AI tools** permission. See [Roles and permissions](/ai/roles-and-permissions). | Off |
+| **Pause all AI** | Holds every AI job where it is. New requests still wait their turn, nothing is lost, and a call already in progress finishes. Unlike switching AI off, the features stay visible. | Off |
+| **Monthly token budget** | A hard stop. Jobs refuse to start once this month's usage reaches it. **0** removes the cap. | 2,000,000 tokens |
+| **Per-person monthly limits** | **Tokens per person** and **Images per person** each person may spend on AI they start. Administrators and the site's own jobs, such as automatic grading, are not capped. **0** means no per-person cap. | 0 |
+| **Concurrent jobs** | How many AI jobs may run at once across the site, 1 to 5. Two suits shared hosting. | 2 |
+| **Faster replies** | Claude's fast mode: the same reply about 2.5× faster, at twice the price per token. Falls back to normal speed if your model does not have it. | Off |
+| **Default thinking mode** | **Fast**, **Balanced**, **Thorough** or **Maximum**. Creators can change it per generation. | Balanced |
+| **Per-request limits** | **Lessons per job**, **Agent steps per run**, **Agent tokens per run** and **Largest skill (characters)**. | 60 lessons, 40 steps, 300,000 tokens, 250,000 characters |
+
+If AI generation stops partway on your host, see [Host limits](/help/troubleshooting#make-each-step-shorter).
 
 ## Automations
 
@@ -56,7 +77,7 @@ AI can make course covers. Images use their own provider, separate from the text
 | **API key** | Leave it empty to use your text provider's key, when it is the same vendor. Add one to use a different key for images. |
 | **Image model** | Leave it empty for the default. Any model ID the provider accepts works. |
 | **Image effort** | **Fast**, **Balanced** or **Best**. For Claude's designed covers, Fast took about 20 seconds with plainer type, Balanced about 40 seconds, and Best about 90 seconds. |
-| **Monthly image limit** | Images the whole site may make each UTC month. Default 80. Image calls that report tokens also count against the token budget. **0** stops all AI images. |
+| **Monthly image limit** | Images the whole site may make each UTC month. Default 50. Image calls that report tokens also count against the token budget. **0** stops all AI images. |
 
 ## Prompts
 
@@ -83,7 +104,7 @@ Each AI feature starts from a prompt you can reword for your site. The reply for
 - **Total**: tokens used out of the **Monthly token budget**, split into tokens in and out, with the number of jobs, and "Within budget" while there is room left.
 - **By feature**: jobs and tokens for each feature, such as **Course generation**, **Course audit**, **Assistant** and **Agent mode**, and tokens spent on failed jobs.
 - **By model**: jobs and tokens for each model and provider.
-- **By person**: tokens and images for each user.
+- **By person**: tokens and images for each user, shown once someone has used AI this month.
 - **History**: every job, with its time, feature, course, model, tokens and status.
 
 ## Related

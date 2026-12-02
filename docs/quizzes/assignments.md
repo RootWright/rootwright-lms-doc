@@ -3,7 +3,7 @@ title: How to add and grade assignments in RootWright LMS
 description: "Add an assignment lesson in RootWright LMS, set points and how students answer, see what students submit, then grade it or return it for revision."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to add and grade assignments in RootWright LMS
@@ -20,11 +20,11 @@ An assignment asks students to hand in work, such as a written answer or a link,
 ::: steps
 1. Open the course in the course builder and click **Curriculum**.
 2. Under **Lessons** (or inside a module), type the lesson title, choose **Assignment** in the type list, and click **Create**. The new lesson opens in the lesson builder.
-3. Click **Blocks** in the left menu. The **Assignment for students** block is already added.
+3. Scroll to the **Assignment for students** block. It is already added.
 4. Set **Points** (default 100) and **Pass Percentage (%)** (default 50).
 5. Under **How students answer**, tick **Written answer**, **Link** or both.
 6. Write the **Instructions**. Students see them above the submission form.
-7. Click **Save lesson**.
+7. Click **Save**.
 :::
 
 ![Creating an assignment lesson from the course curriculum](/images/quizzes/assignments-01-create.jpg)
@@ -33,9 +33,9 @@ An assignment asks students to hand in work, such as a written answer or a link,
 
 ![The Assignment for students block in the lesson builder](/images/quizzes/assignments-02-settings.jpg)
 
-*The **Assignment for students** block. You can also add it to any lesson with **Add a block → Assignment**.*
+*The **Assignment for students** block in the lesson builder.*
 
-To add an assignment to a lesson of another type, open the lesson, go to **Blocks**, and click **Assignment** under **Add a block**. A lesson holds one assignment. Once it is added, the button reads **Assignment added**.
+To add an assignment to a lesson of another type, open the lesson and click **Assignment** under **Check understanding**. A lesson holds one assignment. Once it is added, the button is no longer offered.
 
 ## Assignment options
 
@@ -45,16 +45,16 @@ To add an assignment to a lesson of another type, open the lesson, go to **Block
 | **Pass Percentage (%)** | The share of the points needed to pass. | 50 | Free |
 | **How students answer** | **Written answer** (up to 20,000 characters) and **Link**. | Both | Free |
 | **Instructions** | Shown to students above the submission form. | Empty | Free |
-| **File upload** | Lets students upload files. Shows **Largest file (MB)** and **Allowed file types**. | Off | Pro |
+| **File upload** | A third way to answer: students upload files. Shows **Largest file (MB)** and **Allowed file types**. | Off | Pro |
 | **Due date** | The deadline. Leave it empty for no due date. | None | Pro |
 | **Attempts** | How many times a student may submit. | 1 | Pro |
-| **Accept late submissions** | Lets students submit after the due date. Shows **Late penalty (%)**, taken off the mark of late work. | Off | Pro |
+| **Accept late submissions** | Lets students submit after the due date. Shows **Late penalty (%)**: "Taken off the mark of work submitted after the due date." | Off | Pro |
 | **Largest file (MB)** | The biggest file a student can upload. Leave it empty to use the site default. | Site default | Pro |
 | **Allowed file types** | PDF, DOC, DOCX, PPT, PPTX, XLS, XLSX, ZIP, PNG, JPG, JPEG, TXT, MP4 and MP3. Leave all unticked to allow any type the site allows. | All | Pro |
 
 ![The Pro options with File upload and Accept late submissions on](/images/quizzes/assignments-03-pro-settings.jpg)
 
-*With RootWright LMS Pro, **File upload** and **Accept late submissions** show more options.*
+*With RootWright LMS Pro, ticking **File upload** and switching on **Accept late submissions** show more options.*
 
 The site-wide upload size and file types are under **Settings → Quizzes & assessments → Uploads**.
 
@@ -67,20 +67,20 @@ In the course player, the student sees the points, your instructions and a **You
 2. They click **Save draft** to keep working later, or **Submit for review** to hand it in.
 :::
 
-![The student's submission form](/images/quizzes/assignments-04-student-submit.jpg)
+::: todo Screenshot to add
+The student's submission form. On the test site, the only demo learner in an assignment course has already been graded, so the form is not shown.
+:::
 
-*The submission form with **Written answer** and **Link**.*
+After they submit, the lesson shows **Submitted** and "awaiting review", with a copy of what they sent. Once you grade it, **Your submission** shows **Graded**, **Your score**, the date it was graded, your **Instructor feedback** and **What you sent**.
 
-After they submit, the lesson shows **Submitted** and "awaiting review", with a copy of what they sent. Their score and feedback appear here once you grade it.
+![A graded submission as the student sees it](/images/quizzes/assignments-05-student-submitted.jpg)
 
-![The submission after the student hands it in](/images/quizzes/assignments-05-student-submitted.jpg)
-
-*What the student sees while the submission waits for review.*
+*The student's view after grading: 85 / 100, with the instructor's feedback and what they sent. "You passed this assignment — no further attempts are needed."*
 
 ## Grade a submission
 
 ::: steps
-1. Go to **Teaching → Grading**. Click **Assignments** to show only assignments.
+1. Go to **Teaching → Grading**. Click **Assignments** to show only assignments. Waiting work is on **Waiting**, marked work on **Graded**.
 2. Click **Grade** on the submission. The **Assignment submission** screen opens with the answer and the **Submission details**.
 3. Under **Grade**, enter the **Score**, and optionally **Feedback** for the student.
 4. Click **Save grade**.
@@ -88,15 +88,15 @@ After they submit, the lesson shows **Submitted** and "awaiting review", with a 
 
 ![The grading queue showing one assignment](/images/quizzes/assignments-06-queue.jpg)
 
-*Teaching → Grading, on the **Assignments** tab.*
+*A graded assignment on the **Graded** switch with **Assignments** chosen. Marked work shows **View** instead of **Grade**. Other rows are cropped out.*
 
 ![The Assignment submission screen](/images/quizzes/assignments-07-submission.jpg)
 
-*The submission screen. **Submission details** shows the student, attempt, submission time, points and files.*
+*The submission screen for a graded assignment. **Submission details** shows the student, attempt, when it was submitted and graded, the score, who graded it and the files.*
 
 ![Entering a score and feedback](/images/quizzes/assignments-08-grade.jpg)
 
-*Enter the score out of the assignment's points, add feedback, and click **Save grade**.*
+*The **Grade** form after **Edit grade**: the score out of the assignment's points and the feedback. Click **Save grade**, or **Cancel**.*
 
 The grade box then reads "This submission has been graded." To change it, click **Edit grade**.
 

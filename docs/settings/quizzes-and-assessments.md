@@ -3,12 +3,12 @@ title: Quizzes & assessments settings in RootWright LMS
 description: "Site-wide quiz settings in RootWright LMS: turn assignments, quizzes and the gradebook on or off, set quiz defaults, upload limits, grading and the grade scale."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # Quizzes & assessments settings in RootWright LMS
 
-**Settings → Quizzes & assessments** covers assignments, quizzes, the gradebook, and the defaults every new quiz starts from. It has five sections: **Features**, **Quiz defaults**, **Uploads**, **Grading & publishing** and **Grade scale**.
+**Settings → Quizzes & assessments** in RootWright LMS covers assignments, quizzes, the gradebook, and the defaults every new quiz starts from. It has five sections: **Features**, **Quiz defaults**, **Uploads**, **Grading & publishing** and **Grade scale**. Protected file delivery moved to [Performance](/settings/performance#file-delivery).
 
 ## Features
 
@@ -30,13 +30,12 @@ Scoring, pacing and review defaults. Each quiz can override them.
 
 | Setting | Example | What it does |
 |---|---|---|
-| **Points per question** | 1 | Used when a question doesn't set its own value. |
 | **Points required to pass** | 70% | The share of total points a learner needs to pass. In a course with **Pass to complete** on, the course's **Score needed** is used instead. |
-| **Questions per page** | **All on one page** | Split a long quiz into pages of 1, 2, 5 or 10 questions. Answers save as the student goes. |
+| **Questions per page** | **All on one page** | Or **1 Question**, **2 Questions**, **5 Questions** or **10 Questions** per page. Answers save as the student goes. |
 | **Time limit** | 0 min | Applies to the whole quiz, not each question. 0 turns it off. |
 | **Display order** | **Preserve Order** | Or **Ascending**, **Descending** or **Randomized**. A shuffled order is fixed for the length of an attempt. |
 | **Maximum attempts** | 1 | How many times a student may take a quiz. 0 for unlimited. |
-| **Another try after a wait** | On, 1 day | In a course with **Pass to complete** on, a learner who has used every attempt without passing gets one more try after this wait, and again after each failed try. Off: the next try opens straight away. |
+| **Another try after a wait** | On, 1 day | In a course with **Pass to complete** on, a learner who has used every attempt without passing gets one more try after this wait, and again after each failed try. Set the wait in **minutes**, **hours** or **days**. Off: the next try opens straight away. |
 | **Negative marking** | 0% | The share of a question's points taken away for a wrong answer. 0 turns it off. A question can set its own. |
 | **Feedback mode** | **After Submission** | What a student sees after an attempt is graded. Or **Correct/Incorrect**, **No Feedback** or **On request**. |
 | **Open-ended review** | **Review Required** | With **No Review**, open-ended questions are left out of scoring. |
@@ -53,6 +52,8 @@ The default size and type limits for files uploaded through the LMS. Course and 
 | **Allowed file types** | A list of file extensions anyone may upload. The defaults are pdf, doc, docx, ppt, pptx, xls, xlsx, zip, png, jpg, jpeg and txt. Anything not listed is rejected. |
 
 ## Grading & publishing
+
+The section is titled **Grading**: attempt retention and deadline display.
 
 | Setting | What it does |
 |---|---|

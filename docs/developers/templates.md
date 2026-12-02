@@ -3,7 +3,7 @@ title: RootWright LMS templates and theme overrides
 description: "How RootWright LMS loads its templates, how block themes and Site Editor templates take priority, and the filters that change which certificate or course page template is used."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # RootWright LMS templates and theme overrides
@@ -12,7 +12,7 @@ RootWright LMS does not look up template files in your theme folder. Its PHP tem
 
 ## How templates load
 
-- Dashboard and profile pages load from the plugin's `templates/` folder.
+- Dashboard and profile pages load from the plugin's `templates/` folder (`dashboard-page.php`, `certificate-page.php` and `profiles/`). The dashboard renders as its own document, without the theme header and footer.
 - Certificate pages load from `templates/certificates/` with the built-in designs `sky-landscape.php` and `sky-portrait.php`.
 - Course archive and single course pages use the plugin's block template.
 
@@ -31,6 +31,7 @@ Edit the template in the Site Editor.
 | `template_include` | Choose the template file for a request. |
 | `rootwright_lms_dashboard_standalone` | Show the dashboard without the theme header and footer. |
 | `rootwright_lms_course_page_layout` | Change the layout of the course page. |
+| `rootwright_lms_single_course_buy_options` | Add other ways to buy under the enrol control on the course page. Pro uses it for team seat packs. |
 | `rootwright_lms_certificate_ssr_templates` | Allow-list of certificate template keys. |
 | `rootwright_lms_certificate_template_path` | Replace the file used for a certificate design. The path must be a real `.php` file. |
 

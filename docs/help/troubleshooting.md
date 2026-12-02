@@ -1,9 +1,9 @@
 ---
 title: RootWright LMS troubleshooting and FAQ
-description: "Fix common RootWright LMS problems: test-mode payments, Google on local sites, AI generation stopped by LiteSpeed, nginx or Apache time limits, uploads and emails."
+description: "Fix common RootWright LMS problems: test-mode payments, Google on local sites, wp-admin redirects, AI generation stopped by host time limits, uploads and emails."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # RootWright LMS troubleshooting and FAQ
@@ -25,6 +25,14 @@ Start here when something in RootWright LMS does not work as this documentation 
 **Cause.** Google accepts redirect URIs only on a public domain. Local hosts such as `localhost`, `.test` and `.local` are refused before the consent screen.
 
 **Fix.** Connect from a public staging domain, or use the `rootwright_lms_pro_google_redirect_uri` filter. See [YouTube](/integrations/youtube) and [Google Meet](/integrations/google-meet).
+
+## An instructor or student is sent to the dashboard from wp-admin
+
+**Symptom.** An instructor clicks a link to a RootWright LMS screen in wp-admin, such as one in an email, and lands on `yoursite.com/dashboard` instead. A student who opens wp-admin, even their WordPress profile, lands on the dashboard too.
+
+**Cause.** This is by design. The RootWright LMS admin is for administrators. Instructors and students use the front-end dashboard, and the link opens the same screen there.
+
+**Fix.** Nothing to fix. To let a role of your own keep the other WordPress screens, use the `rootwright_lms_role_opens_wp_admin` filter. See [Admin access and the front-end dashboard](/settings/admin-access).
 
 ## "Mark complete" does nothing on a lesson
 
@@ -243,7 +251,7 @@ Every other request on your site, including other plugins' `admin-ajax.php` call
 
 **Symptom.** A large video fails to upload, or the message says the file is too big.
 
-**Cause.** PHP's upload limit on the host, or the plugin's **Max upload size** (2000 MB by default).
+**Cause.** PHP's upload limit on the host, or the plugin's own upload limit under **Settings → Video & storage**.
 
 **Fix.** Raise the PHP upload limits on your host, or upload to Bunny.net, which uploads straight from the browser. See [Video & storage](/integrations/video-storage).
 
@@ -251,9 +259,9 @@ Every other request on your site, including other plugins' `admin-ajax.php` call
 
 **Symptom.** A new student does not receive the welcome email.
 
-**Cause.** **Send welcome email** was switched off when the account was created, or **Send course emails** is paused under **Settings → Emails**.
+**Cause.** **Send welcome email** was switched off when the account was created, or **Send course emails** is paused under **Settings → Emails → Delivery**.
 
-**Fix.** Turn on the email switch under **Settings → Communication → Emails**, then resend from the student's profile.
+**Fix.** Turn on **Send course emails** under **Settings → Emails → Delivery**, and check the email is on under **Templates → Accounts**. Then resend from the student's profile. Use **Send me a test** on the **Delivery** section to check mail leaves the site.
 
 ## Frequently asked questions
 
@@ -285,13 +293,16 @@ No. Selling through Stripe or PayPal is a Pro feature. A free course, or one enr
 No. RootWright LMS has its own checkout with Pro. It can also sell through FluentCart.
 
 **Can I import a course from LearnDash?**
-Not in this build. There is no LearnDash importer in RootWright LMS 1.0.0.
+Yes, with the **RootWright LMS — Migrator** add-on. It moves courses, lessons, quizzes, students, progress and orders from LearnDash, Tutor LMS, LearnPress, LifterLMS, MasterStudy LMS, Masteriyo LMS and Academy LMS, under **Settings → Migrate**. See [Migrate to RootWright LMS](/migration/migrate-to-rootwright).
 
 **Where do I see a student's grades?**
 Open the student from **People → Students**, then the **Grades** tab. See [Student profile and progress](/students/student-progress).
 
 **Can I change the colors of certificates?**
-Yes. Set the **Accent color** and **Brand logo** under **Settings → Certificates**. See [Certificate studio](/certificates/certificate-studio).
+Yes. Open **Settings → Certificates → Designs** and edit a design, or click **New design**. See [Certificate studio](/certificates/certificate-studio).
+
+**Why did my instructors start getting enrollment emails?**
+**New enrollment — instructor notice** and **Course completed — instructor notice** are on by default. Turn them off under **Settings → Emails → Templates**. See [Email settings](/settings/emails#emails-to-instructors).
 
 ## Still stuck?
 

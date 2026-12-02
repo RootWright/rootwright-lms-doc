@@ -3,12 +3,12 @@ title: What is RootWright LMS
 description: "RootWright LMS is a WordPress learning management system with a Free and a Pro plugin. Create courses, enroll students, run quizzes and issue certificates."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # What is RootWright LMS
 
-RootWright LMS is a learning management system (LMS) that runs inside WordPress. You build courses from lessons and quizzes, enroll students, track their progress and issue certificates, all from the WordPress admin. The Free plugin covers the core course workflow. The Pro plugin adds paid checkout, live meetings, video hosting, AI tools and more.
+RootWright LMS is a learning management system (LMS) that runs inside WordPress. You build courses from lessons and quizzes, enroll students, track their progress and issue certificates. Administrators run the school from the WordPress admin, and instructors and students work from a dashboard on the front end of your site. The Free plugin covers the core course workflow. The Pro plugin adds paid checkout, live meetings, video hosting, AI tools and more.
 
 ## What you can do with each plan
 
@@ -22,7 +22,8 @@ RootWright LMS is a learning management system (LMS) that runs inside WordPress.
 | Sell courses with Stripe or PayPal | No | Yes |
 | Host videos on Bunny.net, Cloudflare Stream or YouTube | No | Yes |
 | Live classes on Zoom or Google Meet | No | Yes |
-| FluentCRM and FluentCart connections | No | Yes |
+| Sell courses through FluentCart | Yes | Yes |
+| Send students to FluentCRM | No | Yes |
 | Drip schedules, gradebook, course Q&A, mock exams | No | Yes |
 | AI course generation, AI audit and AI chat | No | Yes |
 
@@ -37,11 +38,10 @@ Everything you manage sits under **RootWright LMS** in the WordPress sidebar:
 - **Orders** and **Subscriptions** for sales (Pro).
 - **Course Bundles** to sell several courses together (Pro).
 - **Reviews** to moderate course reviews.
-- **Course Page Layout** to edit how course pages look.
 - **Teacher Permissions** to control what instructors can do.
 - **Settings** for every option on the site.
 
-The screen is split into five top tabs: **Dashboard**, **Teaching**, **People**, **Commerce** and **Community**.
+The screen is split into five top tabs: **Dashboard**, **Teaching**, **People**, **Commerce** and **Community**. The menu shows to administrators only. See [Admin access and the front-end dashboard](/settings/admin-access).
 
 ## Next steps
 

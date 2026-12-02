@@ -3,7 +3,7 @@ title: How to accept instructor applications in RootWright LMS
 description: "Let people apply to teach in RootWright LMS: add the application form shortcode to a page, then approve or decline applications from People → Applications."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to accept instructor applications in RootWright LMS
@@ -12,7 +12,7 @@ RootWright LMS can take applications from people who want to teach. Put the appl
 
 ![The Applications inbox with nothing waiting](/images/students/applications-01-inbox.jpg)
 
-*People → Applications. The list is on the left and the selected application opens on the right.*
+*People → Applications. The list is on the left and the selected application opens on the right, with its answers, the applicant, and what approving does.*
 
 ## Put the form on a page
 
@@ -30,8 +30,8 @@ Switch off **Accepting applications** at the top of the inbox to stop taking new
 ::: steps
 1. Go to **People → Applications**. The **Pending** tab lists new applications.
 2. Click an application to open it.
-3. To accept, click **Approve as instructor**. You can add a note, which goes in the approval email.
-4. To refuse, click **Decline…**, give a reason, and click **Decline and email** the applicant. They receive your reason by email.
+3. To accept, click **Approve as instructor**. Click **Add a note** first to put a note in the approval email. Approving gives the existing account the instructor role on top of its WordPress role, and sends "Application approved".
+4. To refuse, click **Decline…**, give a reason, and click **Decline and email** (the button ends with the applicant's first name). The applicant reads your reason in the email.
 :::
 
 Keyboard shortcuts: **J** and **K** move to the next and previous application, **A** approves and **D** declines.
@@ -42,5 +42,6 @@ Applicants and admins are emailed at each step. Edit the emails under **Settings
 
 ## Related
 
-- [Instructors and publish requests](/students/instructors)
+- [Instructors](/students/instructors)
+- [Approve course publish requests](/students/publish-requests)
 - [Roles and permissions](/ai/roles-and-permissions)

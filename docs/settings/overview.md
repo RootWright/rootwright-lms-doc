@@ -1,55 +1,89 @@
 ---
 title: RootWright LMS settings overview
-description: "A map of every RootWright LMS settings area: School, Learning, People, Commerce, Communication, Integrations and Advanced, with what each one controls."
+description: "A map of every RootWright LMS settings area: School, Learning, People, Commerce, Communication, Integrations, Advanced and Migrate, with what each one controls."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # RootWright LMS settings overview
 
-All RootWright LMS options live under **RootWright LMS → Settings**, the gear in the top bar, or **Settings** in the sidebar. The overview lists what needs attention and shows the current value of every area.
+All RootWright LMS options live under **Settings**: the gear in the top bar of the admin, or **Settings** under **RootWright LMS** in the WordPress sidebar. The overview opens first. It lists what needs your attention, then every settings area with the value it is set to now. Changes save as you make them, and the header shows **All changes saved**.
 
-![The Settings overview](/images/settings/settings-01-overview.jpg)
+![The Settings overview with Needs attention and All areas](/images/settings/settings-01-overview.jpg)
 
-*The overview shows items that need attention first, then every area with its current value.*
+*Settings → Overview. **Needs attention** comes first, then **All areas · 21 sections**.*
 
-## Areas
+## Needs attention
 
-Settings are grouped into seven areas in the left menu.
+**Needs attention** lists "things that are costing you right now, each one click from fixed". The count shows next to the title and next to **Overview** in the menu. Each row has a status, the area it belongs to, a line on what is wrong, and a button:
 
-| Area | Pages | What it controls |
+| Example | Status | Button |
 |---|---|---|
-| School | Site & pages, Currency & locale, Search & AI visibility | The school name, support email, dashboard logo, currency, and whether course data and llms.txt are published. |
-| Learning | Courses & lessons, Quizzes & assessments, Certificates, Today & recall | Who can publish courses, reviews, enrollment, catalogue, file uploads, quiz features and defaults, certificate templates, and the daily recall session. |
-| People | Students, Instructors & permissions | Student sign-up and profile visibility, instructor registration, and what instructors can do. |
-| Commerce (Pro) | Checkout & stores, Payment gateways, Tax, Access & webhooks | The default store, Stripe and PayPal, tax rates, and access after cancellation or refund. |
-| Communication | Emails | Whether course emails are sent, delivery health, and the email templates. |
-| Integrations (Pro) | Meetings, CRM, Video & storage, AI | Zoom and Google Meet, FluentCRM, the stream providers, and the AI provider. |
-| Advanced | Performance, Privacy & security | Performance options, and how long IP addresses are kept. |
+| "Stripe is in test mode — real cards are declined" (and the same for PayPal) | **Test mode** | **Go live** opens **Commerce › Payment gateways** |
+| "Email is sending", with the sent and failed counts for the week | **OK** | **Delivery** opens **Emails › Delivery** |
 
-## Overview badges
+## All areas
 
-- **Needs attention** lists items that cost you something right now, such as payment gateways still in test mode.
-- **Test mode** badges appear on Stripe and PayPal until you switch to live keys.
-- **Delivery** opens the email health screen.
+**All areas** shows the 21 sections in groups, each with a one-line summary of its current value, for example "USD · 1,234.56 · symbol before" for **Currency & locale**. Click a row to open that section. A **Test mode** badge marks a section that needs attention.
 
-## Cards or menu
+| Group | Sections | What they control |
+|---|---|---|
+| School | Site & pages, Currency & locale, Search & AI visibility | The school identity, the LMS pages and front-end design, the currency, and structured data and `/llms.txt`. |
+| Learning | Courses & lessons, Quizzes & assessments, Certificates, Today & recall | Publishing, reviews, enrolment, catalogue, files and SCORM packages; quiz features and defaults; certificate templates; the daily Today session and recall. |
+| People | Students, Instructors & permissions | Student sign-up, profiles and the at-risk threshold; how instructors join and what each teaching role may do. |
+| Commerce (Pro) | Checkout & stores, Payment gateways, Tax, Access & webhooks | The default store and receipts, Stripe and PayPal, tax rates and EU VAT numbers, and access after a cancellation or refund. |
+| Communication | Emails | Whether course email is sent, the templates, the sender, the queue and the delivery log. |
+| Integrations (Pro) | Meetings, CRM, Video & storage, AI | Zoom and Google Meet, FluentCRM, video and file storage, and AI: **Connection**, **Cost & load**, **Automations**, **Images**, **Prompts**, **Usage this month** and **Agent access**. |
+| Advanced | Performance, Privacy & security | The fast lane and file delivery; IP retention, privacy consent and download rate limits. |
+| Migrate | Migrate | Moving courses in from another LMS plugin. Shown when the RootWright LMS — Migrator add-on is active. |
 
-Use **Menu** for the left navigation, or **Cards** to see every area as a card on one page.
+## The settings menu
 
-## Search
+The menu on the left lists the same sections under the group names. **Back to Dashboard** returns to the admin dashboard.
 
-Type in **Search settings** or press **/** to jump to a setting.
+- Type in **Search settings**, or press **/**, to jump to a setting.
+- The panel icon next to **Settings** collapses the menu to icons. Click **Expand sidebar** to bring the labels back.
+- A section with more than one part, such as **Emails**, lists its parts under it when it is open.
 
 ## Settings pages
 
-| Area | Page |
+| Section | Page |
 |---|---|
-| School | [Site & pages](/settings/site-and-pages), [Currency & locale](/settings/currency-and-locale), [Search & AI visibility](/settings/search-and-ai-visibility) |
-| Learning | [Courses & lessons](/settings/courses-and-lessons), [Quizzes & assessments](/settings/quizzes-and-assessments), [Certificates](/certificates/certificate-studio), [Today & recall](/learning/daily-recall) |
-| People | [Students](/settings/students), [Instructors & permissions](/ai/roles-and-permissions) |
-| Commerce | [Checkout, tax and access](/commerce/checkout-and-tax), [Payment gateways](/commerce/payment-gateways) |
-| Communication | [Emails](/settings/emails) |
-| Integrations | [Meetings: Zoom](/integrations/zoom) and [Google Meet](/integrations/google-meet), [CRM](/integrations/fluentcrm), [Video & storage](/integrations/video-storage), [AI](/ai/connect-ai-provider) |
-| Advanced | [Performance](/settings/performance), [Privacy & security](/settings/privacy-and-security) |
+| Site & pages | [Site & pages](/settings/site-and-pages) |
+| Currency & locale | [Currency & locale](/settings/currency-and-locale) |
+| Search & AI visibility | [Search & AI visibility](/settings/search-and-ai-visibility) |
+| Courses & lessons | [Courses & lessons](/settings/courses-and-lessons) |
+| Quizzes & assessments | [Quizzes & assessments](/settings/quizzes-and-assessments) |
+| Certificates | [Certificate studio](/certificates/certificate-studio), [Open Badges](/certificates/open-badges) |
+| Today & recall | [Daily recall and the Today view](/learning/daily-recall), [Study plans](/learning/study-plan) |
+| Students | [Students](/settings/students) |
+| Instructors & permissions | [Instructors & permissions](/ai/roles-and-permissions) |
+| Checkout & stores, Tax, Access & webhooks | [Checkout, tax and access](/commerce/checkout-and-tax) |
+| Payment gateways | [Payment gateways](/commerce/payment-gateways) |
+| Emails | [Emails](/settings/emails) |
+| Meetings | [Zoom](/integrations/zoom), [Google Meet](/integrations/google-meet) |
+| CRM | [FluentCRM](/integrations/fluentcrm) |
+| Video & storage | [Video & storage](/integrations/video-storage) |
+| AI | [Connect an AI provider](/ai/connect-ai-provider), [AI settings](/ai/ai-settings), [Agent access](/ai/agent-access) |
+| Performance | [Performance](/settings/performance) |
+| Privacy & security | [Privacy & security](/settings/privacy-and-security) |
+| Migrate | [Migrate to RootWright LMS](/migration/migrate-to-rootwright) |
+
+Who can open wp-admin at all is not a setting. See [Admin access and the front-end dashboard](/settings/admin-access).
+
+## FAQ
+
+**Who can open Settings?**
+Administrators only. Instructors have a **Settings** item in their front-end dashboard for their own profile and preferences.
+
+**Do I need to click Save?**
+No. Each change saves on its own, and the header shows **All changes saved**.
+
+**Why does Payment gateways say Test mode?**
+Stripe or PayPal is still on sandbox keys. Only test payments go through. See [Payment gateways](/commerce/payment-gateways).
+
+## Related
+
+- [Admin dashboard tour](/getting-started/dashboard-tour)
+- [Run the setup wizard](/getting-started/setup-wizard)

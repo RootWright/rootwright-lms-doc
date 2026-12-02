@@ -3,7 +3,7 @@ title: How to connect Zoom to RootWright LMS
 description: "Connect Zoom to RootWright LMS Pro: create a Server-to-Server OAuth app, paste its Account ID, Client ID and Client secret, enable Zoom, then add live meetings to lessons."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to connect Zoom to RootWright LMS
@@ -36,9 +36,9 @@ Live meetings require RootWright LMS Pro.
 
 ::: steps
 1. In WordPress, go to **Settings → Integrations → Meetings**.
-2. In the Zoom card, paste the **Account ID**, **Client ID** and **Client secret**.
-3. Click **Save**.
-4. Switch on **Enable Zoom**, and save again.
+2. In the Zoom card, switch on **Enable Zoom**. The fields below stay greyed out until it is on.
+3. Paste the **Account ID**, **Client ID** and **Client secret**.
+4. Click **Save changes** in the bar at the bottom of the page.
 :::
 
 The **Zoom account** section below the fields fills in once the three IDs are saved. Until then it reads "Save the three ids above first." Cloud recording and personal links for enrolled learners need a paid Zoom plan.

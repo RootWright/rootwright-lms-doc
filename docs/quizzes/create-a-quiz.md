@@ -1,14 +1,14 @@
 ---
 title: How to create a quiz in RootWright LMS
-description: "Create a quiz in RootWright LMS: add a quiz lesson, write questions with answers, mark the correct answer, set points, and configure pass percentage and attempts."
+description: "Create a quiz in RootWright LMS: add a quiz lesson, write questions with answers, mark the correct answer, set points, set the quiz rules, and add quick checks inside a lesson."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # How to create a quiz in RootWright LMS
 
-A quiz is a lesson whose content is one or more questions. Create the quiz lesson in the course builder, add questions in the lesson's **Blocks** section, then set the pass percentage and attempts in the quiz settings.
+A quiz in RootWright LMS is a lesson with a **Quiz** block of questions. Create a lesson of type **Quiz** in the course builder, add questions in its **Quiz** block, mark the correct answers, then set the pass mark and attempts with **Edit rules**.
 
 ## Before you start
 
@@ -18,34 +18,43 @@ A quiz is a lesson whose content is one or more questions. Create the quiz lesso
 ## Create the quiz lesson
 
 ::: steps
-1. In **Curriculum**, open a module and choose **Quiz** from the lesson type dropdown.
-2. Type the quiz name and press **Enter**. The lesson builder opens with **Lesson Type** set to Quiz.
-3. Open **Blocks** from the left menu.
+1. Open the course in the course builder and click **Curriculum**.
+2. In a module, type the lesson title, choose **Quiz** in the lesson type list, and click **Create**. The lesson builder opens.
+3. Scroll to the **Quiz** block, under **Lesson content**.
 :::
 
-![The Blocks section with the Quiz block and Add a question](/images/quizzes/create-a-quiz-01-blocks.jpg)
+You can also add a **Quiz** block to any lesson: under **Check understanding**, click **Quiz**. A lesson holds one Quiz block.
 
-*The Blocks section. The Quiz block holds the questions. Add-a-block buttons sit below it.*
+![The Quiz block with one question and its rules](/images/quizzes/create-a-quiz-01-blocks.jpg)
+
+*The Quiz block. The chips under the title show the rules in force: **Pass mark**, **To complete**, **Attempts**, **Another try** and **Feedback**.*
 
 ## Add a question
 
 ::: steps
-1. Click **Add a question**.
+1. Click **Add question**. A new question opens.
 2. Type the question in **Write a question here**.
-3. Click **Add answer** to add answers. Type each answer in its row.
-4. Click the circle next to the correct answer. It shows **Correct**.
-5. Set **Points** for the question, and optionally tick **Add to recall**.
+3. Optional: change the type from the menu on the right, such as **Multiple choice**. See [Question types](/quizzes/question-types).
+4. Type each answer. Click **Add answer** for more.
+5. Click the circle or box next to each right answer. It shows **Correct**.
+6. Set **Points** with the minus and plus buttons.
+7. Optional: tick **Also ask in recall** to ask learners this question again later. See [Daily recall](/learning/daily-recall).
+8. Click **Save**.
 :::
 
-![A question with three answers, one marked Correct](/images/quizzes/create-a-quiz-02-question.jpg)
+![A question open, with three answers and one marked Correct](/images/quizzes/create-a-quiz-02-question.jpg)
 
-*Three answers. The first is marked Correct. The question type is Multiple choice, where students tick every option they think is right.*
+*An open Multiple choice question. Students tick every option they think is right. The closed row above shows the correct answer, the answer count, the type and the points.*
 
-If no answer is marked, the question shows "No correct answer marked" until you mark one.
+A question with a problem shows a warning sign in its row, for example **No correct answer marked**, **Needs at least two answers** or **Needs a question**. Click a question's row to open or close it.
 
-## Quiz settings
+The three dots at the end of an open question hold **Duplicate question**, **Reset question** and **Remove question**. Removing takes it off this lesson only.
 
-Click **Settings** on the Quiz block. The settings apply to this quiz only, and fields marked with a dot override the site defaults.
+To bring in questions another lesson already has, click **Import**. See [Share questions between lessons](/quizzes/shared-questions).
+
+## Quiz rules
+
+Click **Edit rules** in the Quiz block. Save the lesson first: a new quiz reads "Save the lesson to set the quiz's rules." The settings apply to this quiz only. Fields marked with a dot override the site defaults.
 
 ![The Quiz Settings dialog](/images/quizzes/create-a-quiz-03-settings.jpg)
 
@@ -53,18 +62,37 @@ Click **Settings** on the Quiz block. The settings apply to this quiz only, and 
 
 | Setting | Default | What it does |
 |---|---|---|
-| Points Per Question | 1 | Points for each correct answer. |
-| Pass Percentage (%) | 70 | Minimum score to pass. In a course with a pass requirement, the course score needed is used instead. |
-| Negative Marking (%) | 0 | Percentage of a question's points taken off for a wrong answer. 0 turns it off. |
-| Questions Per Page | empty | 1, 2, 5 or 10 questions on screen at once. |
-| Time Limit (Minutes) | 0 | Time limit for the whole quiz. 0 turns it off. |
-| Question Display Order | Preserve Order | Preserve, Ascending, Descending or Randomized. |
-| Attempts Allowed | 1 | How many times a student may try. 0 means unlimited. |
-| Another try after a wait | On, 1 day | A wait before another attempt, in days, hours or minutes. |
-| Show Feedback | After Submission | After Submission, Correct/Incorrect, No Feedback or On request. |
-| Open-Ended Review | Review Required | Whether written answers need manual review. |
+| **Pass Percentage (%)** | 70 | Minimum score to pass. In a course with **Pass to complete** on, the course's **Score needed** is used instead. |
+| **Must pass to complete** | On for a new quiz | The lesson completes only when the learner reaches the pass percentage. Off: any submitted attempt completes it, unless the course's **Pass to complete** is on. |
+| **Negative Marking (%)** | 0 | Share of a question's points taken off for a wrong answer. 0 turns it off. Unanswered questions are never penalised. |
+| **Questions Per Page** | Empty | 1, 2, 5 or 10 questions on screen at once. |
+| **Time Limit (Minutes)** | 0 | Time limit for the whole quiz. 0 turns it off. |
+| **Question Display Order** | Preserve Order | **Preserve Order**, **Ascending**, **Descending** or **Randomized**. |
+| **Attempts Allowed** | 1 | How many times a student may take the quiz. 0 means unlimited. |
+| **Another try after a wait** | On, 1 day | In a course with **Pass to complete** on, a learner who used every attempt without passing gets one more try after this wait. Off: the next try opens straight away. |
+| **Show Feedback** | After Submission | **After Submission**, **Correct/Incorrect**, **No Feedback** or **On request**. With **On request**, answers stay hidden until the learner asks, and revealing a question locks their answer to it. |
+| **Open-Ended Review** | Review Required | Whether open-ended answers need manual review. |
 
-Click **Save Settings**, then **Save lesson**.
+Click **Save Settings**. **Reset** puts every setting back to the site default.
+
+## Add quick checks inside a lesson
+
+A **Quick check** is one to three questions in the middle of a lesson's text. It is not graded. What a learner misses comes back in their recall.
+
+::: steps
+1. In **Lesson content**, type **/** and choose **Quick check**.
+2. Type the **Question** and the answers. Tick every answer that is right.
+3. Click **Add an answer** for more answers, up to six.
+4. Optional: write an **Explanation, shown after answering (optional)**.
+5. Click **Add a question** for a second or third question.
+6. Click **Save**.
+:::
+
+![A Quick check block with two questions](/images/quizzes/create-a-quiz-04-quick-check.jpg)
+
+*A Quick check with two questions. Each question has an **Add an answer** pill and, once there is more than one question, a **Remove** pill.*
+
+**Remove** takes that question out of the block. It shows only while the block has more than one question.
 
 ## Test it
 
@@ -72,5 +100,7 @@ Open the course as a student, or use a test account, and take the quiz. Check th
 
 ## Related
 
-- [Question types](/quizzes/question-types).
-- [Mastery percentage gating](/quizzes/mastery-gating).
+- [Question types](/quizzes/question-types)
+- [Share questions between lessons](/quizzes/shared-questions)
+- [Mastery gating](/quizzes/mastery-gating)
+- [Exams](/quizzes/exams)

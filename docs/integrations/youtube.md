@@ -3,7 +3,7 @@ title: How to connect YouTube videos in RootWright LMS
 description: "Connect YouTube to RootWright LMS Pro: create a Google OAuth client, add the Client ID and secret, connect your account, then use YouTube videos in lessons."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # How to connect YouTube videos in RootWright LMS
@@ -30,9 +30,9 @@ YouTube connection requires RootWright LMS Pro and a Google Cloud project.
 5. Turn the **YouTube** switch on.
 :::
 
-![The Stream providers screen with YouTube configured](/images/integrations/video-storage-02-providers.jpg)
+![The Stream providers screen with the YouTube card needing attention](/images/integrations/video-storage-02-providers.jpg)
 
-*Settings → Integrations → Video & storage. The YouTube card shows **Configured** once its settings are saved.*
+*Settings → Integrations → Video & storage. The YouTube card shows **Configured** once its settings are saved. Here it shows **Needs attention**: "The YouTube connection no longer works: Google refused it. Connect YouTube again." Click **Edit** to reconnect.*
 
 When the connection works, the form shows **Google account connected** and a **Disconnect** button. If it does not, see the note below.
 

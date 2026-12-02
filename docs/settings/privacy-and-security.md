@@ -1,14 +1,14 @@
 ---
 title: Privacy & security settings in RootWright LMS
-description: "Set how long RootWright LMS keeps IP addresses, and rate-limit how many course files one account can download in a time window."
+description: "Set how long RootWright LMS keeps IP addresses, ask students and buyers to agree to your privacy policy, and rate-limit how many course files one account can download."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # Privacy & security settings in RootWright LMS
 
-**Settings → Privacy & security** controls what the site keeps about people, and how hard downloads can be pulled. It has two sections: **Privacy** and **Rate limit**.
+**Settings → Privacy & security** in RootWright LMS controls what the site keeps about people, the privacy policy they agree to, and how hard downloads can be pulled. It has three sections: **Privacy**, **Privacy consent** and **Rate limit**.
 
 ## Privacy
 
@@ -21,6 +21,27 @@ last_verified: 2026-11-03
 - IP addresses are recorded at signup and on public instructor applications, and used only to limit automated abuse.
 - They are erased automatically once they pass this age.
 - Set 0 to keep them indefinitely. Under GDPR you would need a documented reason to do that.
+
+## Privacy consent
+
+A box people must tick to agree to your privacy policy before they go on. The date they agree is kept.
+
+![The Privacy consent section](/images/settings/privacy-security-04-consent.jpg)
+
+*Settings → Privacy & security → Privacy consent. **Ask at sign-up** is off by default.*
+
+| Setting | What it does |
+|---|---|
+| **Policy page** | The page the box links to. The default is **WordPress privacy policy page**, the one set under **Settings → Privacy** in WordPress. Only published pages are listed. |
+| **Checkbox text** | The label next to the box. Words in `{curly braces}` become the link to the policy page, as in `I agree to the {privacy policy}.` Leave it empty for the default. |
+| **Ask at sign-up** | New students must tick the box to create an account. |
+| **Ask at checkout** | Buyers must tick the box before they pay. The date is kept on each order. |
+
+::: steps
+1. Go to **Settings → Privacy & security → Privacy consent**.
+2. Pick the **Policy page**, or keep the WordPress privacy policy page.
+3. Switch on **Ask at sign-up**, **Ask at checkout**, or both.
+:::
 
 ## Rate limit
 

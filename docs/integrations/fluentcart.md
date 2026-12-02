@@ -3,7 +3,7 @@ title: How to sell courses with FluentCart
 description: "Sell RootWright LMS courses through FluentCart: link a course to a FluentCart product, choose FluentCart as the payment store, and understand which billing intervals and events grant or remove access."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # How to sell courses with FluentCart
@@ -18,20 +18,20 @@ FluentCart is a WordPress store plugin. RootWright LMS can sell courses through 
 ## Link a course to a FluentCart product
 
 ::: steps
-1. Open the course in the course builder and click **Pricing & Access**.
-2. Under **Store product**, in **Link a product**, choose **FluentCart** as the **Store**. Then type at least two characters in **Product** to find an existing product, or click **Create FluentCart product** to make one from the course.
-3. Click **Update** to save the course.
+1. Open the course in the course builder. On **Basics**, find **Store** under **Price** and click **Manage**.
+2. Under **How this course is sold**, in **Link a product**, choose **FluentCart** as the **Store**. Then type at least two characters in **Product** to find an existing product, or click **Create FluentCart product** to make one from the course.
+3. Click **Done**, then **Update** to save the course.
 :::
 
-Under **Settings → Checkout & stores**, the **Default store** setting decides which store sells courses when more than one is connected. Choose **Automatic (store priority)** to keep the built-in order, or pick FluentCart to always sell through it.
+Under **Settings → Commerce → Checkout & stores**, the **Default store** setting decides which store sells courses when more than one is connected. Choose **Automatic (store priority)** to keep the built-in order, or pick FluentCart to always sell through it. Courses FluentCart cannot sell still fall through to the other stores. While FluentCart is not active, the option reads **FluentCart (plugin inactive)**.
 
-![The Store product section with FluentCart chosen as the store](/images/integrations/fluentcart-02-link-product.jpg)
+![The How this course is sold panel with Linked products and Link a product](/images/integrations/fluentcart-02-link-product.jpg)
 
-*Pricing & Access → Store product. Until a product is linked, the course can't be purchased.*
+*Course builder → Basics → Price → Store → **Manage**. Until a product is linked, the course can't be purchased. Pick FluentCart in **Store** once the plugin is active.*
 
-![Checkout & stores with Default store set to FluentCart](/images/integrations/fluentcart-01-default-store.jpg)
+![Checkout & stores with the Default store setting highlighted](/images/integrations/fluentcart-01-default-store.jpg)
 
-*Settings → Checkout & stores. This setting has its own **Save changes** bar. Click **Discard** to undo a change you have not saved.*
+*Settings → Commerce → Checkout & stores → Checkout. A change shows a **Save changes** bar. Click **Discard** to undo a change you have not saved.*
 
 ## What grants and removes access
 

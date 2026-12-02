@@ -3,7 +3,7 @@ title: What the RootWright LMS migrator brings across
 description: "Every course, lesson, quiz, question type, student, order and file the RootWright LMS migrator moves from LearnDash, Tutor LMS, LearnPress and others."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro), Migrator 1.0.0
-last_verified: 2026-11-09
+last_verified: 2026-12-02
 ---
 
 # What the RootWright LMS migrator brings across
