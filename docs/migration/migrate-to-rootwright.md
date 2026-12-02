@@ -3,12 +3,12 @@ title: How to migrate to RootWright LMS from another LMS
 description: "Move courses, lessons, quizzes, students, progress and orders into RootWright LMS from LearnDash, Tutor LMS, LearnPress, LifterLMS and more, with undo."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro), Migrator 1.0.0
-last_verified: 2026-11-09
+last_verified: 2026-12-02
 ---
 
 # How to migrate to RootWright LMS from another LMS
 
-To migrate to RootWright LMS, install the **RootWright LMS — Migrator** add-on and go to **Settings → Advanced → Migrate**. Pick the LMS you are leaving, check what the scan found, choose **Copy into RootWright LMS** or **Complete migration**, and start. Courses, lessons, quizzes, students, progress and orders come across, and you can undo the whole migration from the same screen.
+To migrate to RootWright LMS, install the **RootWright LMS — Migrator** add-on and go to **Settings → Migrate**. Pick the LMS you are leaving, check what the scan found, choose **Copy into RootWright LMS** or **Complete migration**, and start. Courses, lessons, quizzes, students, progress and orders come across, and you can undo the whole migration from the same screen.
 
 ## Before you start
 
@@ -37,28 +37,30 @@ Only the plugins whose data is on your site appear on the migrate screen.
 ## Step 1: Choose the LMS you are leaving
 
 ::: steps
-1. In the RootWright LMS admin, go to **Settings** and click **Migrate** under **Advanced**.
-2. Under **Migrate to RootWright LMS**, click the card for your old LMS, for example **Tutor LMS** or **LearnDash**. Each card reads **Scan this site's … content**.
+1. In the RootWright LMS admin, go to **Settings** and click **Migrate**, the last item in the settings menu.
+2. Under **Found on this site**, click the card for your old LMS, for example **Tutor LMS** or **LearnDash**. Each card reads **Courses, students and orders**.
 :::
 
-![The Migrate screen with a card for each LMS found on the site and a Your last migration card at the bottom](/images/migration/migrate-01-choose-source.jpg)
+A row of four steps, **Choose LMS**, **Review**, **Method** and **Migrate**, shows where you are.
 
-*Settings → Advanced → Migrate. After a migration has run, a **Your last migration** card lets you open its log or undo it.*
+![The Migrate screen with the Last migration card above a card for each LMS found on the site](/images/migration/migrate-01-choose-source.jpg)
+
+*Settings → Migrate. After a migration has run, the **Last migration** card shows its status and a **View log or undo** link.*
 
 If no supported LMS data is on the site, the screen shows **Nothing to migrate** instead of the cards.
 
 ## Step 2: Check what the scan found
 
-The scan reads your old LMS and writes nothing. The screen is titled **{LMS} — what we found** and shows six counts: **Courses**, **Lessons**, **Quizzes**, **Questions**, **Students** and **Reviews**.
+The scan reads your old LMS and writes nothing. The screen is titled **{LMS} — what we found**, with the line "Nothing has been written yet. Check the numbers, then choose how to migrate." It shows six counts: **Courses**, **Lessons**, **Quizzes**, **Questions**, **Students** and **Reviews**.
 
-Read the **Before you start** box under the counts. It lists everything that will not come across exactly, before you commit to anything. For example:
+Read the box under the counts, titled with how many items it holds, for example **5 things to know before you start**. It lists everything that will not come across exactly, before you commit to anything. For example:
 
 - `1 "scale" question has no equivalent in RootWright LMS and will be skipped.`
 - `1 Tutor LMS course bundle is not migrated as a bundle; its courses and their students are.`
 
-![The Tutor LMS scan results with six counts and a Before you start box listing skipped questions, Zoom meetings and a course bundle](/images/migration/migrate-02-scan-results.jpg)
+![The Tutor LMS scan results with six counts and a box listing skipped questions, an assignment deadline, Zoom meetings and a course bundle](/images/migration/migrate-02-scan-results.jpg)
 
-*A Tutor LMS scan. The **Before you start** box only appears when there is something to warn about.*
+*A Tutor LMS scan. The warning box only appears when there is something to warn about.*
 
 ## Step 3: Choose which courses to migrate
 
@@ -97,15 +99,15 @@ Click the green button to start. It names the option and, if you picked courses,
 
 ## Step 5: Let it run
 
-The run screen shows a progress bar, how many courses are done, and the stage it is on: **Course details**, **Lessons and quizzes**, **Students**, **Student progress**, **Quiz attempts and assignments**, **Reviews**, **Announcements** and **Recalculating progress** for each course, then **Orders and payments**, **WooCommerce and EDD orders** and **Instructors and applications** once at the end.
+The run screen is titled with the option and the LMS, for example **Copy into RootWright LMS from Tutor LMS**. It shows a progress bar, how many courses are done, and a row of stages. Under **Each course**: **Details**, **Lessons**, **Students**, **Progress**, **Results**, **Reviews**, **Announcements** and **Recount**. Under **Then, once**: **Orders**, **Store orders** and **Instructors**. Each stage gets a tick when it is done.
 
-While it runs, the title reads **Copy into RootWright LMS — in progress** with the line **You can close this tab. The migration keeps its place and resumes from here.** The status line names the stage and the course, for example **0% — 0 of 2 courses · Course details · TT Photography Basics**.
+While it runs, the line under the title reads "You can close this tab. The migration keeps going in the background and keeps its place." A paused run reads "Paused — nothing is running. Resume continues from the exact record it stopped at."
 
 ![A paused migration at 0% with the Pause, Stop and Resume buttons under an empty log that reads Working…](/images/migration/migrate-06-paused-run.jpg)
 
-*A paused run. The title still says **in progress**; **Resume** is the button that tells you it is paused.*
+*A paused run, from an earlier version of the screen. **Resume** is the button that tells you it is paused.*
 
-- **You can close the tab.** The migration saves its place after every record and carries on in the background through WP-Cron. Open **Settings → Migrate** again and it picks up where it is.
+- **You can close the tab.** The migration saves its place after every record and carries on in the background through WP-Cron. Open **Settings → Migrate** again and it opens the running migration.
 - **Pause** stops it until you click **Resume**. A small site can finish before a pause lands.
 - **Stop** ends it early. Everything migrated so far is kept.
 - **No emails are sent.** Students are not welcomed again to courses they joined years ago, and migrated announcements arrive as drafts.
@@ -114,13 +116,15 @@ The migration works in small steps that stay inside your host's time limit, so a
 
 ## Step 6: Check the log
 
-When the run finishes, the title reads **Copy into RootWright LMS — finished** (or **Complete migration — finished**) and the counts show what came across: courses, lessons, questions, students, progress rows, quiz and assignment results, reviews, announcements, orders, and anything not migrated.
+When the run finishes, the status reads **Finished**, the line under the title gives the start and end times, and every stage has a tick. The counts show what came across, grouped as **Content** (courses, lessons, questions), **People** (students), **Activity** (progress rows, quiz and assignment results, reviews, announcements) and **Payments** (orders and payments, and orders not migrated).
 
-![A finished migration: 100%, 2 of 2 courses, counts for each kind of record, and a log with skipped and warning lines](/images/migration/migrate-05-finished-run.jpg)
+![A finished LifterLMS migration: 100%, 1 of 1 course, every stage ticked, and the content counts](/images/migration/migrate-05-finished-run.jpg)
 
-*Use **All**, **Skip**, **Warn** and **Error** to filter the log. The number next to each filter is how many lines it has.*
+*A finished run. Scroll down for the counts and the log.*
 
-Read the **Skip** and **Warn** lines before you switch off your old LMS, as the screen asks: **Migration finished. Check the skipped and warning lines above before you deactivate your old LMS.** Common ones:
+Use **All**, **Skipped**, **Warnings** and **Errors** to filter the log. The number next to each filter is how many lines it has.
+
+Read the skipped and warning lines before you switch off your old LMS, as the screen asks: "Migration finished. Check the skipped and warning lines in the log before you deactivate your old LMS." Common ones:
 
 - **A question type was skipped.** It has no equivalent in RootWright LMS, or it needs Pro.
 - **A draft lesson is now open.** RootWright LMS lessons have no draft state, so a lesson that was unpublished in your old LMS can be opened by enrolled students. Remove it from the course if it is not ready.
@@ -130,14 +134,16 @@ Then open a few migrated courses in **Teaching → Courses** and check them as a
 ## Undo a migration
 
 ::: steps
-1. Go to **Settings → Advanced → Migrate**.
-2. Click **Your last migration**, then **Undo this migration**.
+1. Go to **Settings → Migrate**.
+2. On the **Last migration** card, click **View log or undo**, then **Undo this migration**.
 3. Your browser asks **Undo this migration (Copy into RootWright LMS)?** Click **OK**. Everything the migration created is removed, **including any enrollments or progress recorded in RootWright LMS since it ran**. Your original courses are not affected.
 :::
 
-The title changes to **Copy into RootWright LMS — undone** and only **Migrate something else** is left. After you leave the screen, the **Your last migration** card is gone, because there is nothing left to undo.
+The run now reads "This migration was undone. Everything it created has been removed. Your original courses were not touched." Only **Migrate something else** is left. The **Last migration** card stays on the Migrate screen, with **View log** instead of **View log or undo**, because the log is the record of what the run did.
 
 ![A migration marked undone, with its counts and log still shown and only the Migrate something else button](/images/migration/migrate-07-undone.jpg)
+
+*An undone run, from an earlier version of the screen. The wording on your screen follows the text above.*
 
 Undoing a **Complete migration** turns the converted courses back into your old LMS's courses. A running migration must be stopped first.
 
@@ -173,7 +179,7 @@ You tried to undo a migration that is still running. Click **Stop**, then **Undo
 
 ### Some questions are missing
 
-They were skipped. The **Skip** filter in the log says which and why. If the reason is that the type needs RootWright LMS Pro, activate Pro and run the migration again.
+They were skipped. The **Skipped** filter in the log says which and why. If the reason is that the type needs RootWright LMS Pro, activate Pro and run the migration again.
 
 ## Frequently asked questions
 

@@ -1,113 +1,134 @@
 ---
 title: How daily recall works in RootWright LMS
-description: "Set up daily recall in RootWright LMS: turn on the Today view, choose what learners see first, set how many recall items they get a day, and turn on reminders and Telegram."
-plan: Free
+description: "Set up daily recall in RootWright LMS: turn on Today, set how many recall items learners get a day, add recall prompts to lessons, and see the learner's short day, study days and rating buttons."
+plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How daily recall works in RootWright LMS
 
-Daily recall helps learners remember what they studied. Each day, a learner gets a short **Today** session. It shows the recall items that are due, then the next lesson in their course. Each item comes back on a schedule that follows how well the learner remembers it.
+Daily recall helps learners remember what they studied. In RootWright LMS each learner gets a short **Today** session every day: the recall items that are due, then their next lesson. Each item comes back on a schedule that follows how well the learner remembered it last time.
 
-You set up daily recall in **Settings → Learning → Today & recall**. You add the questions to recall in each lesson.
+You set it up in **Settings → Learning → Today & recall**, and you add the prompts to recall in each lesson.
 
 ## Turn the Today view on or off
 
 ::: steps
 1. Go to **Settings → Learning → Today & recall**.
-2. Under **Today**, switch **Today view** on or off.
-3. Under **Opens first**, choose what a learner sees when they open their dashboard, until they choose for themselves. The options are **Today** and **Browse (the course overview)**.
+2. In the **Today** section, switch **Today view** on or off.
+3. Under **Opens first**, choose what a learner sees when they open their dashboard, until they choose for themselves: **Today** or **Browse (the course overview)**.
 :::
 
 ![The Today & recall settings with the Today view switched on](/images/learning/daily-recall-01-today-settings.jpg)
 
-*Settings → Learning → Today & recall → Today. Switching Today view off removes Today for every learner. Courses and lessons are not affected.*
-
-## What learners see
-
-The first time a learner opens **Today**, it asks **How long do you want to study each day?** They pick 5, 10, 15, 20 or 30 minutes, and can switch on a **Daily recall reminder** email. **Start** builds the session. **Skip** leaves the goal for later.
-
-![The Today goal picker a learner sees on first visit](/images/learning/daily-recall-06-goal.jpg)
-
-*Today, first visit. The goal can be changed later in the learner's Settings.*
-
-Today then builds one short session: recall items that are due, and the next lesson under **CONTINUE**. The ring at the top right counts finished items, for example "0/1".
-
-![A Today session with the next lesson to continue](/images/learning/daily-recall-07-today-session.jpg)
-
-*A Today session with no recall due yet. **Open lesson** starts the lesson. **Skip for today** moves on.*
+*Settings → Learning → Today & recall → Today. "Off removes Today for every learner. Courses and lessons are not affected."*
 
 ## Set how much learners recall
 
-Click **Recall** in the settings sidebar. These settings apply to every learner.
+Open the **Recall** section. These settings apply to every learner.
 
 | Setting | Default | What it does |
 |---|---|---|
 | **Show memory strength** | On | Shows learners a 0 to 100 score for how well they remember a course. Hiding it does not change what is scheduled. |
-| **Most recall items a day** | 50 | The most items Today builds for each learner in one session. The rest wait for the next day. Nothing is dropped. A learner who chooses to keep going can do more. |
+| **Most recall items a day** | 50 | Per learner, in the session Today builds. The rest waits; nothing is dropped. A learner who chooses to keep going can do more. |
 | **Most new items a day** | 15 | How many never-answered items a learner meets in one day. A learner can choose fewer. |
-| **Keep recall answers for** | 24 months | How long old answers are kept. Older answers are deleted, and each learner's schedule is kept. Set 0 to keep every answer. |
+| **Keep recall answers for** | 24 | Months. Older answers are deleted, and each learner's schedule is kept. 0 keeps every answer. |
 
 ![The Recall settings](/images/learning/daily-recall-02-recall-settings.jpg)
 
 *Settings → Learning → Today & recall → Recall.*
 
-## Turn on reminders
+## Turn on reminders (Pro)
 
-Click **Reminders** in the settings sidebar.
+Open the **Reminders** section. **Daily recall reminders** offers learners an email: one a day, at the time they choose, on days they have something due to recall. Each learner turns their own on and picks the time, on Today's first visit or in their settings. Off, no learner is offered a reminder and none is sent.
 
-When **Daily recall reminders** is on, a learner can ask for an email reminder. Each learner turns their own reminder on and picks a time. The reminder is offered the first time they open Today, and they can change it in their settings. If you switch this off, no learner is offered a reminder, and none are sent.
-
-To change the text of the reminder, go to **Settings → Communication → Emails** and edit **Learning reminders**.
+To change the message, edit **Learning reminders** under **Settings → Communication → Emails**.
 
 ![The Reminders settings](/images/learning/daily-recall-03-reminders.jpg)
 
 *Settings → Learning → Today & recall → Reminders.*
 
-## Connect Telegram (optional)
+## Connect Telegram (Pro)
 
-Telegram lets learners get their recall reminders in a Telegram chat, where they can answer them. You create the bot yourself.
+Telegram sends learners their recall reminders in a Telegram chat, where they can answer them. You create the bot yourself.
 
 ::: steps
-1. In Telegram, start a chat with **@BotFather** and send `/newbot`.
-2. Follow the steps and copy the token that BotFather gives you.
-3. In RootWright LMS, go to **Settings → Learning → Today & recall → Telegram**.
+1. In Telegram, talk to **@BotFather** and send `/newbot`.
+2. Follow the steps and copy the token BotFather gives you.
+3. In RootWright LMS, open **Settings → Learning → Today & recall → Telegram**.
 4. Paste the token into **Bot token** and click **Connect bot**.
 :::
 
-RootWright LMS checks the token with Telegram, points the bot at your site, and stores the token encrypted. It is not shown again. Each learner connects their own chat from their study settings.
+The token is checked with Telegram, the bot is pointed at your site, and the token is then kept encrypted. It is never shown again. Each learner connects their own chat from their study settings.
 
 ![The Telegram settings](/images/learning/daily-recall-04-telegram.jpg)
 
-*Settings → Learning → Today & recall → Telegram.*
+*Settings → Learning → Today & recall → Telegram. The token in this screenshot is hidden.*
+
+The same settings page also holds **Testing out** (see [Mastery gating](/quizzes/mastery-gating)) and, in Pro, **Study plans** (see [Study plans](/learning/study-plan)).
 
 ## Add recall items to a lesson
 
-Recall items are question and answer pairs. Learners see them in the Today session when they are due.
+Recall items are a prompt and its answer. Learners see them in Today when they are due.
 
 ::: steps
-1. Open the lesson in the lesson builder.
-2. In the left menu, click **Recall**.
-3. Enter a **Prompt** (the question) and an **Answer**.
-4. Click **Add recall item**.
+1. Open the lesson in the lesson builder. Save a new lesson once first.
+2. Scroll to **Recall**, or click **Recall** under **On this page**.
+3. Click **Add prompt**.
+4. Enter the **Prompt** (a question to ask again later) and the **Answer** (what a learner should remember).
+5. Click **Save**.
 :::
 
-To add many items at once, click **Import CSV**. The file has two columns, prompt and answer, and up to 500 rows. A prompt that the lesson already has is left out.
+With Pro, **Import CSV** adds many prompts at once: two columns, prompt and answer, up to 500 rows.
 
-![The Recall section of the lesson builder with two items](/images/learning/daily-recall-05-recall-items.jpg)
+![The Recall section of the lesson builder with two prompts](/images/learning/daily-recall-05-recall-items.jpg)
 
-*Lesson builder → Recall. Each saved item has an edit and a delete icon.*
+*Lesson builder → Recall, "2 prompts · asked again later so learners remember". Each prompt has an edit and a remove icon.*
 
-## Testing out
+Removing a prompt asks **Remove this recall item?** first. Learners stop being asked it, and what they already answered is kept.
 
-Click **Testing out** in the settings sidebar. This controls what happens when a learner passes a skill's test.
+Quiz questions with **Also ask in recall** ticked and the student's own questions also come back in Today. See [Question types](/quizzes/question-types) and [My recall questions](/learning/my-recall-questions).
 
-When **Lessons of a skill passed by a test count as finished** is on, the lessons of that skill are marked done. They count toward finishing the course and its certificate. When it is off, the skill is still passed, but its lessons stay open for the learner to do.
+## What learners see in Today
+
+The first time a learner opens **Today**, it asks **How long do you want to study each day?** They pick 5, 10, 15, 20 or 30 minutes and can switch on a **Daily recall reminder** email. **Start** builds the session. **Skip** leaves the goal for later.
+
+![The Today goal picker a learner sees on first visit](/images/learning/daily-recall-06-goal.jpg)
+
+*Today, first visit. "You can change it later in Settings."*
+
+Today then shows one item at a time. The ring at the top right counts finished items, for example "0/2". For a recall item, the learner clicks **Show answer**, then answers **How well did you remember it?** with one of four buttons:
+
+| Button | Hint shown on hover |
+|---|---|
+| **Forgot it** | It comes back in a few minutes |
+| **Took effort** | It comes back soon |
+| **Remembered** | It comes back later |
+| **Knew it instantly** | It comes back much later |
+
+A question the learner wrote shows as **Your question**.
+
+![A recall card in Today with its answer shown and the four rating buttons](/images/learning/daily-recall-07-today-session.jpg)
+
+*A recall card after **Show answer**. **Browse courses instead** leaves Today for the course list.*
+
+### A 5-minute short day
+
+When the session holds more than one item and would take longer than five minutes, Today offers **Short on time? Do 5 minutes**. It keeps recall first and fits the day into five minutes: "Five minutes it is. The rest waits for another day." Recall stays due and the next lesson stays next. Finishing what is kept finishes the session and counts the day. The lab account did not have enough waiting to show the link, so this is from the plugin code (`ui/Student/Components/Today/shortDay.js`).
+
+### Study days and the streak
+
+In their dashboard **Settings → Study**, a learner sets **Daily goal**, **Open on**, **Days I study** and **Time zone**, then clicks **Save study settings**. "A day you don't study on never breaks your streak." Only a missed study day counts against the streak. The study day and the streak turn over at midnight in the learner's time zone.
+
+![The learner's Study settings with Days I study](/images/learning/daily-recall-08-study-settings.jpg)
+
+*Dashboard → Settings → Study. All seven days are ticked by default.*
 
 ## Related
 
 - [Lessons](/learning/lessons)
-- [Lesson completion](/learning/lesson-completion)
 - [My recall questions](/learning/my-recall-questions)
+- [Video questions](/learning/video-questions)
+- [Retention reports](/learning/retention-reports)
 - [Settings overview](/settings/overview)

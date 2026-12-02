@@ -3,7 +3,7 @@ title: How to store course files in Cloudflare R2
 description: "Attach course files in RootWright LMS Pro from a Cloudflare R2 bucket: enter the account ID, bucket, and an R2 API token, optionally add a public URL, then switch the driver on."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-02
+last_verified: 2026-12-02
 ---
 
 # How to store course files in Cloudflare R2

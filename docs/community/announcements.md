@@ -3,7 +3,7 @@ title: How to send an announcement in RootWright LMS
 description: "Send an announcement to learners in RootWright LMS: write the message, choose who sees it and where, set a priority and dates, require acknowledgement, and track reads."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to send an announcement in RootWright LMS
@@ -12,7 +12,7 @@ An announcement shows a message to your learners on their dashboard, at the top 
 
 ![The Announcements list](/images/community/announcements-01-list.jpg)
 
-*Community → Announcements. Each row shows the status, the reach, and how many learners read and acknowledged it.*
+*Community → Announcements. Each row shows the status, the reach, and how many learners read and acknowledged it, with edit, report, archive and delete icons.*
 
 ## Write an announcement
 
@@ -21,15 +21,15 @@ An announcement shows a message to your learners on their dashboard, at the top 
 2. Under **Message**, enter a **Title** and write the message. Type **/** to choose a block. **Standard**, **Focus** and **Full screen** change the editor view.
 3. Under **Who sees it**, choose **Every learner** (everyone enrolled in any course) or **Only some learners**.
 4. Under **When**, set **Starts** and **Ends**. Leave them empty to start now, or to never end.
-5. On the right, choose a **Priority**: **Normal**, **Important** or **Urgent**.
+5. On the right, choose a **Priority**: **Normal**, **Important** or **Urgent**. The **Announcement** card below it previews the title.
 6. Under **Where**, choose where it shows. See below.
-7. Under **Also send by**, switch on **Email** or **Telegram** to send it outside the site too.
+7. Under **Also send by**, switch on **Email** or **Telegram** to send it outside the site too. With the RootWright Community plugin there is also **Community bell**.
 8. Click **Publish**, or **Save draft** to finish later.
 :::
 
 ![The New announcement editor with a demo message](/images/community/announcements-02-editor.jpg)
 
-*The editor. The **Announcement** preview on the right shows the title as learners will see it.*
+*The editor, with **Priority** and **Where** on the right.*
 
 ## Choose who sees it
 
@@ -53,8 +53,9 @@ With **Only some learners**, open **Add condition…** and pick one or more cond
 | **Dashboard banner** | As a banner on the learner's dashboard. |
 | **Top of the course** | At the top of the course. |
 | **A dialog on the next visit** | In a dialog the next time the learner visits. |
+| **Also post in the course space** | In the course's community space, for all its members. Shown only with the RootWright Community plugin, and needs the **Community bell** switch on. |
 
-All three are on by default.
+All of them are on by default.
 
 ## Ask learners to acknowledge it
 

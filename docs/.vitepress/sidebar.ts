@@ -61,9 +61,14 @@ export const sections: DocSection[] = [
       { text: 'Lessons and topics screens', link: 'lessons-and-topics' },
       { text: 'Marketing, listing and learning options', link: 'course-details-options' },
       { text: 'Course settings and access', link: 'course-settings' },
+      { text: 'Course prerequisites', link: 'prerequisites' },
       { text: 'Co-instructors and course team', link: 'course-team', pro: true },
       { text: 'Generate a course with AI', link: 'generate-with-ai', pro: true },
       { text: 'Drip schedule', link: 'drip-schedule', pro: true },
+      { text: 'Seat packs', link: 'seat-packs', pro: true },
+      { text: 'Gradebook and grading', link: 'gradebook-and-grading', pro: true },
+      { text: 'SCORM packages', link: 'scorm', pro: true },
+      { text: 'Translate courses (WPML, Polylang)', link: 'multilingual' },
       { text: 'Course categories', link: 'categories' },
       { text: 'Course tags', link: 'tags' },
       { text: 'The course page students see', link: 'course-page' },
@@ -78,8 +83,11 @@ export const sections: DocSection[] = [
     items: [
       { text: 'Lessons', link: 'lessons' },
       { text: 'Lesson completion', link: 'lesson-completion' },
+      { text: 'Learning path (learner)', link: 'learning-path' },
+      { text: 'Grades (learner)', link: 'grades' },
       { text: 'Video questions', link: 'video-questions', pro: true },
       { text: 'Study plan', link: 'study-plan', pro: true },
+      { text: 'Study calendar', link: 'study-calendar', pro: true },
       { text: 'Daily recall', link: 'daily-recall' },
       { text: 'My recall questions', link: 'my-recall-questions' },
       { text: 'Retention reports', link: 'retention-reports', pro: true }
@@ -93,6 +101,7 @@ export const sections: DocSection[] = [
     items: [
       { text: 'Create a quiz', link: 'create-a-quiz' },
       { text: 'Question types', link: 'question-types' },
+      { text: 'Share questions between lessons', link: 'shared-questions' },
       { text: 'Assignments', link: 'assignments' },
       { text: 'Exam system', link: 'exams', pro: true },
       { text: 'Grading and results', link: 'grading-and-results' },
@@ -109,8 +118,10 @@ export const sections: DocSection[] = [
     items: [
       { text: 'Enroll students', link: 'enroll-students' },
       { text: 'Student profile and progress', link: 'student-progress' },
+      { text: 'Student nudges', link: 'student-nudges', pro: true },
       { text: 'Import and enroll in bulk', link: 'groups' },
       { text: 'Instructors and publish requests', link: 'instructors' },
+      { text: 'Publish requests', link: 'publish-requests' },
       { text: 'Instructor applications', link: 'instructor-applications' },
       { text: 'What students see', link: 'student-experience' },
       { text: 'The student dashboard', link: 'student-dashboard' }
@@ -155,7 +166,9 @@ export const sections: DocSection[] = [
       { text: 'Orders and subscriptions', link: 'orders-and-subscriptions' },
       { text: 'Discounts and coupons', link: 'discounts' },
       { text: 'Course bundles', link: 'course-bundles', pro: true },
-      { text: 'Invoices and transactions', link: 'invoices-and-transactions', pro: true }
+      { text: 'Seat packs for teams', link: 'seat-packs', pro: true },
+      { text: 'Invoices and transactions', link: 'invoices-and-transactions', pro: true },
+      { text: 'Correct VAT (late VAT ID)', link: 'vat-correction', pro: true }
     ]
   },
   {
@@ -204,7 +217,8 @@ export const sections: DocSection[] = [
       { text: 'Students', link: 'students' },
       { text: 'Emails', link: 'emails' },
       { text: 'Performance', link: 'performance' },
-      { text: 'Privacy & security', link: 'privacy-and-security' }
+      { text: 'Privacy & security', link: 'privacy-and-security' },
+      { text: 'Admin access', link: 'admin-access' }
     ]
   },
   {

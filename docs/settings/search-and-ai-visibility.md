@@ -3,7 +3,7 @@ title: Search & AI visibility settings in RootWright LMS
 description: "Turn on Course structured data and a /llms.txt course index in RootWright LMS so search engines and AI assistants can read your course catalogue."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # Search & AI visibility settings in RootWright LMS

@@ -1,14 +1,14 @@
 ---
 title: Email settings in RootWright LMS
-description: "Manage RootWright LMS course emails: check delivery and send a test, turn templates on or off, set the sender and branding, tune the queue and read the delivery log."
+description: "Manage RootWright LMS course emails: check delivery, turn templates on or off, instructor notices, one-click unsubscribe, the sender, the queue and the delivery log."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # Email settings in RootWright LMS
 
-**Settings → Emails** controls the transactional email your school sends: what gets sent, to whom, and how it looks. It has five sections: **Delivery**, **Templates**, **Sender & branding**, **Queue & retries** and **Delivery log**.
+**Settings → Emails** controls the transactional email RootWright LMS sends for your school: what gets sent, to whom, and how it looks. It has five sections: **Delivery**, **Templates**, **Sender & branding**, **Queue & retries** and **Delivery log**.
 
 ## Delivery
 
@@ -25,7 +25,7 @@ Whether course email is getting out, and who it comes from.
 
 ## Templates
 
-Every email the school sends, grouped by what triggers it. The header counts how many are on, for example "61 of 71 on".
+Every email the school sends, grouped by what triggers it. The header counts how many are on, for example "69 of 78 on", and each group has its own count.
 
 ![The Templates section](/images/settings/emails-03-templates.jpg)
 
@@ -36,7 +36,26 @@ Every email the school sends, grouped by what triggers it. The header counts how
 - **Expand all** opens every group.
 - **Edit** opens the email designer.
 
-The groups are **Accounts**, **Instructor applications**, **Enrollment**, **Progress & completion**, **Quizzes & assignments**, **Certificates**, **Messages**, **Reviews**, **Comments**, **Course publishing**, **Purchases**, **Announcements**, **AI**, **Course Q&A**, **Drip content** and **Learning reminders**.
+Each email shows who gets it (**Student**, **Instructor**, **Admins** or **Specific person**), what it is for, and its subject line. A **Queued** badge means it goes out through the background queue rather than at once.
+
+The groups are **Accounts**, **Instructor applications**, **Enrollment**, **Progress & completion**, **Quizzes & assignments**, **Certificates**, **Messages**, **Reviews**, **Comments**, **Course publishing**, **Purchases**, **Announcements**, **Teams**, **AI**, **Course Q&A**, **Drip content** and **Learning reminders**.
+
+### Emails to instructors
+
+Two instructor notices are on by default and go to every instructor on the course, not only the lead:
+
+| Email | Group | Subject |
+|---|---|---|
+| **New enrollment — instructor notice** | **Enrollment** | <code v-pre>{{student.name}} enrolled in {{course.title}}</code> |
+| **Course completed — instructor notice** | **Progress & completion** | <code v-pre>{{student.name}} finished {{course.title}}</code> |
+
+Both are **Queued**, so a purchase that enrolls a student in several courses never waits on your mail server. Switch either one off in **Templates** if your instructors do not want them. If you saved the course completed notice before this version, your own on or off choice is kept.
+
+### One-click unsubscribe
+
+Optional course emails, such as progress, review and announcement emails, carry an **Unsubscribe** link at the bottom. It turns off that kind of email for the person who got it, with one click and no sign-in, and they can turn it back on under **Settings** in their dashboard. The same emails carry `List-Unsubscribe` headers, so mail apps that support them can show their own unsubscribe button.
+
+Account emails, such as the welcome and password reset emails, never get a link, because nobody can opt out of them. If you customised a template and removed the link, RootWright LMS adds an unsubscribe line to the footer anyway. Keep the <code v-pre>{{site.unsubscribe_url}}</code> tag in custom templates to place it yourself.
 
 ## Sender & branding
 
@@ -58,6 +77,7 @@ One-to-one email, such as enrolled, graded or certificate issued, is sent immedi
 | **Messages per run** | 50 | How many queued emails each run sends. Lower it if your host rate-limits outgoing mail. |
 | **Retry attempts** | 3 | How many times a message is retried before it is marked failed. |
 | **Keep the log for** | 30 days | Delivered messages are pruned after this many days. Failed ones are kept twice as long. 0 keeps everything. |
+| **Admin notifications go to** | Blank | Comma-separated addresses for the admin emails. Leave blank to use the site's admin email. |
 
 The **Queue status** line counts messages waiting, sent and failed.
 
@@ -67,7 +87,18 @@ The background job is WordPress cron, which only runs when someone visits the si
 
 ## Delivery log
 
-The last messages the site tried to send, newest first. Filter by **All**, **Waiting**, **Sent** or **Failed**, and click **Refresh** to update. Each row shows the recipient, subject, email type, status and time.
+The last messages the site tried to send, newest first. Filter by **All**, **Waiting**, **Sent** or **Failed**, and click **Refresh** to update. The columns are **Recipient**, **Subject** (with the email type under it), **Status** and **When**.
+
+## FAQ
+
+**Why do my instructors get an email for every enrollment?**
+**New enrollment — instructor notice** is on by default. Turn it off under **Templates → Enrollment**.
+
+**A student unsubscribed by mistake. How do they get the emails back?**
+They turn the emails back on under **Settings** in their dashboard. The page they see after unsubscribing says so too.
+
+**Can students unsubscribe from the welcome or password reset email?**
+No. Account emails have no unsubscribe link.
 
 ## Related
 

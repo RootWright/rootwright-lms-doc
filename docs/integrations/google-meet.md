@@ -3,7 +3,7 @@ title: How to connect Google Meet to RootWright LMS
 description: "Connect Google Meet to RootWright LMS Pro: create a Google OAuth client, add the redirect URI, enter the Client ID and secret, click Connect, then add Meet links to lessons."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to connect Google Meet to RootWright LMS
@@ -41,18 +41,19 @@ You can use the same OAuth client for YouTube and Google Drive. You still enter 
 
 ::: steps
 1. In WordPress, go to **Settings → Integrations → Meetings**, then click **Google Meet** in the sidebar.
-2. Click **Copy** next to the **Redirect URI**. It looks like `https://example.com/wp-json/rootwright-lms/v2/integrations/google/callback`, with your own domain. It is generated from your site address, so copy it again if you move the site.
-3. In Google Cloud Console, open the OAuth client and add the copied address under **Authorized redirect URIs**. Click **Save**.
-4. Back in WordPress, paste the **Client ID** and **Client secret** into the fields on the **Google Meet** screen.
-5. Click **Save**.
-6. Click **Connect Google account**. Google opens its sign-in page. Choose the account that will host the meetings.
-7. On Google's consent screen, approve access to Google Calendar events. RootWright LMS asks for only this permission, `calendar.events`.
-8. Google returns you to **Settings → Integrations → Meetings**. Click **Google Meet** in the sidebar and check that **Enable Google Meet** is switched on.
+2. Switch on **Enable Google Meet**. The fields below stay greyed out until it is on.
+3. Click **Copy** next to the **Redirect URI**. It looks like `https://example.com/wp-json/rootwright-lms/v2/integrations/google/callback`, with your own domain. It is generated from your site address, so copy it again if you move the site.
+4. In Google Cloud Console, open the OAuth client and add the copied address under **Authorized redirect URIs**. Click **Save**.
+5. Back in WordPress, paste the **Client ID** and **Client secret** into the fields on the **Google Meet** screen.
+6. Click **Save changes** in the bar at the bottom of the page.
+7. Click **Connect Google account**. Google opens its sign-in page. Choose the account that will host the meetings.
+8. On Google's consent screen, approve access to Google Calendar events. RootWright LMS asks for only this permission, `calendar.events`.
+9. Google returns you to **Settings → Integrations → Meetings**. Click **Google Meet** in the sidebar and check that **Enable Google Meet** is switched on.
 :::
 
 ![The Google Meet screen under Meetings, before connecting](/images/integrations/google-meet-01-meetings-google.jpg)
 
-*Settings → Integrations → Meetings → Google Meet. **Connect Google account** stays disabled until you save the Client ID and Client secret.*
+*Settings → Integrations → Meetings → Google Meet, before it is switched on. **Connect Google account** stays disabled until you save the Client ID and Client secret: "Enter the Client ID and secret above, then save."*
 
 ::: todo Screenshot to add
 **What:** Google's consent screen with the calendar events permission listed.
@@ -151,7 +152,7 @@ Recording: the host starts it from inside Meet, on Google Workspace plans that i
 
 ## Messages you may see
 
-- **"Add the Client ID and Client secret first, then save."** Paste both values into the **Google Meet** screen, click **Save**, then click **Connect Google account** again.
+- **"Add the Client ID and Client secret first, then save."** Paste both values into the **Google Meet** screen, click **Save changes**, then click **Connect Google account** again.
 - **"No meeting provider is configured. An administrator can connect Zoom or Google Meet under RootWright LMS → Settings → Integrations."** The Live Meeting block shows this notice until Google Meet is connected and enabled.
 - **"Google authentication failed — check the Client ID, Secret and refresh token in Settings → Integrations."** The saved connection no longer works. Click **Disconnect**, then **Connect Google account** again.
 - **"Could not create the Google Meet: …"** Google returned an error. The text after the colon is Google's own message. Check that the Google Calendar API is turned on and that the connected account is still active.

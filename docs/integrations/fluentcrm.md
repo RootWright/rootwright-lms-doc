@@ -3,7 +3,7 @@ title: How to connect FluentCRM to RootWright LMS
 description: "Connect FluentCRM to RootWright LMS Pro: install FluentCRM, turn on CRM sync, choose the new contact status, then add list and tag rules that run as students learn."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # How to connect FluentCRM to RootWright LMS

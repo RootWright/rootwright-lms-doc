@@ -1,41 +1,52 @@
 ---
 title: How to create course categories in RootWright LMS
-description: "Create course categories in RootWright LMS under Teaching → Categories & tags, then assign a category to a course in its details."
+description: "Create course categories in RootWright LMS under Teaching → Categories & tags → Categories, then pick one for a course under Where it shows on Basics."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # How to create course categories in RootWright LMS
 
-Categories group courses in the catalog. Create them once under **Teaching → Categories & tags**, then pick one for each course in its **Course category** field.
+Categories group courses in the catalog. In RootWright LMS, create them once under **Teaching → Categories & tags → Categories**, then pick one for each course in the **Category** field under **Where it shows** on the course's **Basics** step.
 
 ## Create a category
 
 ::: steps
-1. Go to **RootWright LMS → Teaching**, then open **Categories & tags**.
+1. Go to **Teaching → Categories & tags** and open **Categories**.
 2. Click **New category**.
 3. Enter a **Category name**, for example "Art and Craft".
 4. Click **New category** in the dialog. The category appears in the list with its slug, such as `art-and-craft`.
 :::
 
-![The Categories list with Art and Craft added](/images/courses/categories-02-added.jpg)
+![The New category dialog](/images/courses/categories-01.jpg)
 
-*The list shows each category, its slug and how many courses use it.*
+*The **New category** dialog. Its button stays greyed out until you type a name.*
 
-![The Categories screen before any category exists](/images/courses/categories-01.jpg)
+![The Categories list searched for Art](/images/courses/categories-02-added.jpg)
 
-*The Categories screen with no categories. Use **New category** to add one.*
+*The list shows each category's **Name**, **Slug** and how many **Courses** use it. **Search categories** narrows it.*
 
 ## Assign a category to a course
 
-Open the course in the editor, go to **Details**, and choose a value in **Course category**. The field searches existing categories. If it shows "No results found", create the category first.
+Open the course in the course builder. On **Basics**, under **Where it shows**, choose a value in **Category** ("Search or pick a category"). The field searches existing categories. Click **Update** to save.
 
-## Rename a category
+## Rename or delete a category
 
-Use **Rename** next to a category to change its name.
+Click **Rename** on a category's row to change its name. The bin icon deletes it, after you confirm.
+
+## FAQ
+
+**Can a course have more than one category?**
+Pick one main category per course. Use [tags](/courses/tags) for extra labels.
+
+**Why does a category show 0 courses?**
+No course uses it yet. Pick it on a course's **Basics** step.
+
+**Where do students see categories?**
+On course cards: the category is printed above the course title.
 
 ## Related
 
-- [Course tags](/courses/tags) add a second layer of filtering.
-- [The Courses screen](/courses/courses-screen).
+- [Course tags](/courses/tags)
+- [The Courses screen](/courses/courses-screen)

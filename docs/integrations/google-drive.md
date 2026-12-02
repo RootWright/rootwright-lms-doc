@@ -3,7 +3,7 @@ title: How to attach Google Drive files to lessons
 description: "Attach course material from Google Drive in RootWright LMS Pro: create a Google OAuth client, connect your Google account, set a root folder, then attach files to lessons."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to attach Google Drive files to lessons
@@ -48,7 +48,7 @@ Google asks for two permissions. **drive.readonly** lets RootWright LMS browse y
 
 ![The Google Drive settings form](/images/integrations/google-drive-01-settings.jpg)
 
-*Settings → Integrations → Video & storage → File storage → Google Drive. On this `.test` site **Connect Google Drive** is disabled, and the form offers a **Refresh token** field instead.*
+*Settings → Integrations → Video & storage → File storage → Google Drive → **Set up**. On this `.test` site **Connect Google Drive** is disabled: "Google will not send you back to this site's address." The form offers a **Refresh token** field instead.*
 
 ## Connect a local site
 

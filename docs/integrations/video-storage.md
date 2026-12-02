@@ -3,7 +3,7 @@ title: Video hosting and storage in RootWright LMS
 description: "Host lesson videos in RootWright LMS Pro with Bunny.net, Cloudflare Stream or YouTube, set upload limits, completion threshold and watermarks, and choose the default provider."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-10-28
+last_verified: 2026-12-02
 ---
 
 # Video hosting and storage in RootWright LMS
@@ -14,9 +14,9 @@ RootWright LMS Pro hosts lesson videos through a streaming provider. Three provi
 Video hosting is part of RootWright LMS Pro.
 :::
 
-![The Video & storage settings with the three stream providers](/images/settings/video-storage-01.jpg)
+![The Video & storage settings with the three stream providers](/images/integrations/video-storage-02-providers.jpg)
 
-*Video & storage lists the three providers. Each card shows its status and a switch to turn it on.*
+*Settings → Integrations → Video & storage → Stream providers. Each card shows its status (**Configured** or **Needs attention**, with the reason), a switch to turn it on, and **Edit**.*
 
 ## Choose a provider
 
@@ -34,7 +34,8 @@ Under **Playback & uploads**:
 
 - **Max upload size** defaults to 2000 MB. Set 0 to remove the plugin's own cap. PHP's upload limit still applies.
 - **Completion threshold** defaults to 90%. A student has finished the video when they watch that share of it.
-- **Watermark videos** adds the student's identity to the playing video. Off by default. You can show the email, the name, or the user ID, with a set opacity and how often it moves.
+- **Vimeo access token** lets the player resolve private Vimeo files. Leave it empty if you don't embed Vimeo videos.
+- **Watermark videos** draws the student's identity over lesson videos, so a screen recording can be traced. Off by default. **Watermark shows** **Email + user ID**, **Name + user ID** or **User ID only**, with a **Watermark opacity** and how often it **Moves every**. It is not shown to guests on preview lessons, to admins or course instructors, or over YouTube.
 
 Accepted video formats are MP4, WebM, OGG and MOV.
 

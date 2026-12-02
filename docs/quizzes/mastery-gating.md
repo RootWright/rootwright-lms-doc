@@ -1,104 +1,116 @@
 ---
 title: How to lock skills until learners master the ones before them
-description: "Use the Skill map in a RootWright LMS course to group lessons into skills, say which skill comes first, and keep a skill closed until the learner has mastered what it requires."
+description: "Use the Learning path in a RootWright LMS course to group lessons into skills, say which skill comes after which, and keep a skill locked until the learner has mastered what comes first."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to lock skills until learners master the ones before them
 
-The skill map lets you group a course's lessons into skills and say which skill needs which. Learners see the course as a map. They are led to the next skill they are ready for. You can keep a skill closed until the skill it requires has been mastered.
+In RootWright LMS, mastery gating keeps a skill closed until a learner has mastered the skills it comes after. You set it up in the course's **Learning path**: group lessons into skills, say which skill comes after which, and switch on **Lock until ready** for the skills that must wait.
 
-A course with no skills works as it always has. The skill map is optional.
+This page covers building the learning path in the course builder and its gating rules. For what learners see, see [The learner's learning path](/learning/learning-path).
+
+A course with no skills works as it always has. The learning path is optional.
 
 ## Before you start
 
-- The course has lessons. Each lesson can belong to one skill.
+- The course is saved and has lessons. A lesson belongs to one skill.
 
-## Add a skill
+## Set up a skill and what it comes after
 
 ::: steps
-1. Open the course in the course builder and click **Skill map**.
-2. Click **Add a skill**.
-3. In **Name**, enter what a learner will be able to do, such as "Make a flat wash".
-4. Optional: in **What it is, for learners**, write a short description.
-5. Under **Made of**, tick the modules and lessons that belong to this skill.
-6. Click **Save skill map**.
+1. Open the course in the course builder, go to **Launch**, and click **Learning path** under **Optional extras**.
+2. On the **Skills** tab, click **Add a skill**, or click the arrow on a skill to open it.
+3. In **Skill name**, enter what a learner will be able to do, such as "Lay a graded wash". Optionally add a line under it for learners.
+4. Under **Lessons**, tick the lessons and modules that belong to this skill.
+5. Under **Comes after**, click each skill a learner must master first.
+6. Switch on **Lock until ready** if the skill must stay closed until then.
+7. Click **Save learning path**.
 :::
 
-![The skill map with one unsaved skill](/images/quizzes/mastery-gating-01-skill-map.jpg)
+![The Learning path drawer with two skills](/images/quizzes/mastery-gating-01-skill-map.jpg)
 
-*Skill 1 under **Made of** lists the modules and lessons of the course. Tick a module to add all of its lessons, including lessons you add to it later.*
+*Course builder → Launch → Learning path. The second skill shows "after Mix clean colours" under its name.*
 
-A lesson belongs to one skill.
+A lesson already used by another skill shows **In** *skill name* and cannot be ticked. Ticking a whole module also takes lessons you add to it later.
 
-A lesson already used by another skill shows **in another skill** and cannot be ticked.
+![A skill that comes after another, with Lock until ready switched on](/images/quizzes/mastery-gating-02-requires.jpg)
 
-## Set what a skill requires
+*"Lay a graded wash" comes after "Mix clean colours", with **Lock until ready** on. The bar at the foot reads "Not saved yet. The course's own Save does not save the learning path."*
 
-Under **Requires**, choose another skill that this skill needs first. Add more than one if you need to.
+## How gating works
 
-Turn on **Keep it closed until what it requires is mastered** to lock the skill:
+| Setting | What a learner who is not ready gets |
+|---|---|
+| **Lock until ready** on | The skill's lessons stay locked. The lesson reads "This lesson opens once you have learned: *skill name*." |
+| **Lock until ready** off | The lessons open. A notice reads "This lesson builds on *skill name*. You can read it now, but it is best learned after." with a **See the skill map** link. |
 
-- **On**: a learner who is not ready cannot open the skill.
-- **Off**: a learner who is not ready can still open it, and the page tells them what it rests on.
+- A skill with nothing under **Comes after** is open from the start.
+- If no skill comes after another, learners take the skills top to bottom, in the order listed.
+- A skill cannot come after a skill that already comes after it. That skill shows crossed out, with "Crossed out: it already comes after this one."
 
-![A skill that requires another skill and is kept closed until then](/images/quizzes/mastery-gating-02-requires.jpg)
+![The notice a learner sees on a lesson whose skill comes after one they have not mastered](/images/quizzes/mastery-gating-05-learner-open-notice.jpg)
 
-*"Lay a graded wash" requires "Mix clean colours" and is kept closed until then. The summary under the name reads "1 lesson · after Mix clean colours · kept closed until then".*
+*With **Lock until ready** off, the exam opens and the notice reads "This lesson builds on Mix clean colours. You can read it now, but it is best learned after."*
 
-A skill that requires nothing is open from the start, wherever it is listed. If no skill requires another yet, skills are learned in the order listed, each one after the one above it.
+::: todo Screenshot to add
+A locked lesson, with **Lock until ready** on. The demo course on the test site has the lock off, so the locked state was not captured. Its message is from the plugin code (`app/Services/SkillMap/SkillGate.php`).
+:::
 
-### What learners see
+## Check it as learners will see it
 
-With **Keep it closed until what it requires is mastered** on, the lessons in the skill show a lock in the course outline. The lesson's status reads "This lesson opens once you have learned: Mix clean colours."
+Click the **Learner preview** tab. It shows the path as a new learner sees it on the course page: each step, whether it is open from the start, and what it comes after. While you have unsaved changes, it reads "Showing your unsaved changes. Learners see them once you save."
 
-![The course outline with the exam lesson locked](/images/quizzes/mastery-gating-04-learner-locked.jpg)
+![The Learner preview tab](/images/quizzes/mastery-gating-03-saved-map.jpg)
 
-*The learner's course outline. The exam lesson shows a lock until the skill it requires is mastered.*
-
-With the switch off, the lesson opens, and a notice at the top tells the learner what it builds on, with a **See the skill map** link.
-
-![The notice a learner sees on a lesson whose skill is not yet mastered](/images/quizzes/mastery-gating-05-learner-open-notice.jpg)
-
-*"This lesson builds on Mix clean colours. You can read it now, but it is best learned after."*
-
-## See it as learners will
-
-After you save, the **As learners will see it** panel shows the map as saved: each skill in order, with what it comes after.
-
-![The saved skill map and the As learners will see it preview](/images/quizzes/mastery-gating-03-saved-map.jpg)
-
-*Below the skills: the learner preview, then the testing-out settings.*
+*Step 1 is "Open from the start". Step 2 reads "Best after Mix clean colours · can open early", because its lock is off.*
 
 ## Let learners test out of a skill
 
-A learner who already knows a skill can take a short test instead of its lessons. Passing it passes the skill and everything it rests on.
+::: pro
+Testing out needs RootWright LMS Pro.
+:::
+
+A learner who already knows a skill can take a short test instead of its lessons. A pass marks the skill, and everything before it, as mastered. Set it up on the **Testing out** tab.
+
+![The Testing out tab](/images/quizzes/mastery-gating-06-testing-out.jpg)
+
+*Testing out with 8 questions per test and an 80% pass mark, offered for both skills.*
 
 | Setting | What it does |
 |---|---|
-| **Offer testing out in this course** | Turns testing out on for the course. |
-| **Questions in a test** | How many questions a test draws from the skill's own quiz and checkpoint questions. A skill with fewer questions is tested with all it has. One with fewer than three has no test. |
-| **Share that must be right to pass, in percent** | From 50 to 100. |
-| **Skills it is offered for** | Tick the skills that offer a test. A skill must be saved first. |
+| **Let learners test out** | Turns testing out on for the course. |
+| **Questions per test** | How many questions a test draws from the skill's quiz and checkpoint questions. A skill with fewer uses all it has. A skill with fewer than three has no test. |
+| **Pass mark** | From 50 to 100 percent. |
+| **Offered for** | The skills that offer a test. |
 
-Click **Save testing out** to save these settings. They save separately from the skill map.
+Testing out is saved with the same **Save learning path** button.
 
 ## Order and remove skills
 
 - Use the up and down arrows on a skill to change the order.
-- Use the trash icon on a skill to remove it.
+- Use the trash icon to remove a skill. The skill goes when you save, with what learners have reached in it. Its lessons stay in the course.
 
-## Save the skill map
+## Save the learning path
 
-The skill map has its own **Save skill map** button. Saving the course does not save the skill map.
+The learning path has its own **Save learning path** button, at the foot of the drawer while there are changes. The course's own **Update** does not save it. **Discard** drops your changes. A "Learning path saved." message confirms a save.
 
-The page shows **Not saved yet. The course's own Save does not save the skill map.** until you click **Save skill map**.
+## FAQ
+
+**Does a course need a learning path?**
+No. Leave it empty and the course works as it always has.
+
+**Can a lesson be in two skills?**
+No. A lesson belongs to one skill.
+
+**What counts as mastering a skill?**
+Every lesson in the skill is done. If the skill's lessons have recall items, the learner must also still remember them well (on average about 85%), shown by a recall a week or more after they first met them. Passing the skill's test-out test in Pro also counts. A mastered skill whose recall later drops below 70% needs a refresh. This is from the plugin code (`app/Services/SkillMap/MasteryEvaluator.php`).
 
 ## Related
 
 - [Course builder](/courses/course-builder)
-- [Lessons](/learning/lessons)
-- [Quizzes](/quizzes/create-a-quiz)
+- [The learner's learning path](/learning/learning-path)
+- [Create a quiz](/quizzes/create-a-quiz)
 - [Grading and results](/quizzes/grading-and-results)

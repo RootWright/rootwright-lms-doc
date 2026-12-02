@@ -3,7 +3,7 @@ title: How to sell a course bundle in RootWright LMS
 description: "Create a course bundle in RootWright LMS Pro: pick the courses, set one or more price options, cap purchases, add an automatic discount and publish the bundle."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to sell a course bundle in RootWright LMS

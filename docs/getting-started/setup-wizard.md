@@ -1,9 +1,9 @@
 ---
 title: How to run the RootWright LMS setup wizard
 description: "Run the RootWright LMS setup wizard: choose what you are setting up, create or reuse the required pages, set the essentials, add payments and a first course."
-plan: Free
+plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to run the RootWright LMS setup wizard
@@ -28,7 +28,7 @@ The wizard opens after you activate RootWright LMS.
 | **5. First course** | Optional. Creates a course from a title. |
 | **6. Done** | Shows what the wizard set up and where to go next. |
 
-The top of the wizard shows the current step and the time left. Click **Save & exit** at any point to leave. Your place is saved, and you can pick up from the dashboard.
+The top of the wizard shows the six steps, the current one, and the time left, for example **About 5 min left**. The Welcome screen counts five steps, because **Done** is not a step you fill in. Click **Save & exit** at any point to leave. Your place is saved, and you can pick up from the dashboard.
 
 ## Step 1: Welcome
 
@@ -64,12 +64,13 @@ Two pages are required:
 The other pages are optional. They include **Sign in**, **Create account**, **Reset password**, **Verify a certificate**, **Certificate**, **Student profiles**, **Instructor profiles** and **Bundles**.
 
 ::: steps
-1. Check the plan. A page marked **Using your page** already exists and keeps its content.
-2. Click **Create 1 page** to create any page the plan marks as new. The button shows how many pages it will create.
+1. Check the plan. A page marked **Using your page** already exists and keeps its content. "It already has its block" means the page is ready.
+2. If the plan marks pages as new, click the create button. It shows how many pages it will create, for example **Create 1 page**.
 3. To pick pages yourself, click **Choose pages myself**.
+4. Click **Continue**. If a required page is still missing, the button reads **Continue anyway**.
 :::
 
-In **Choose pages myself**, each page has a **Change** link. **Change** switches the row to a page picker: leave it on the suggested name to create a new page, or pick a page you already have. **Checkout** is not included until you tick it. Click **Done choosing** to close the list.
+In **Choose pages myself**, each page has a **Change** link. **Change** switches the row to a page picker: leave it on the suggested name to create a new page, or pick a page you already have. When the site has no checkout page yet, **Checkout** is not included until you tick it. Click **Done choosing** to close the list.
 
 ![The Choose pages myself view with the Bundles picker open](/images/getting-started/setup-wizard-03-choose-pages.jpg)
 
@@ -85,9 +86,9 @@ Each page holds one RootWright LMS block. Do not remove the block from a page, o
 
 The Essentials step sets four things:
 
-- **Currency and locale**: the currency and how prices are shown.
-- **Sign-up**: whether people can create their own student accounts.
-- **Sign-in screens**: whether RootWright LMS replaces the WordPress login screen.
+- **Currency**: the currency course prices are shown in. The row shows an example, such as "Prices show as $1,234.56".
+- **Sign-up**: **Let students create their own accounts**. Off means only you can add learners.
+- **Sign-in screens**: **Use the plugin's own sign-in screens** sends `wp-login.php` to the sign-in page. It stands down by itself if the sign-in page goes missing, so it cannot lock you out.
 - **Support email**: optional. The wizard keeps it with your settings for your records. Learners don't see it anywhere yet.
 
 ![The Essentials step](/images/getting-started/setup-wizard-04-essentials.jpg)
@@ -102,17 +103,21 @@ These match the screens in **Settings → Currency & locale**, **Settings → St
 
 The Payments step is optional. You can use the store you already have, or keep the site free for now.
 
-![The Payments step with WooCommerce found on the site](/images/getting-started/setup-wizard-05-payments.jpg)
+![The Payments step with Rootwright checkout with Stripe or PayPal selected](/images/getting-started/setup-wizard-05-payments.jpg)
 
-*Step 4. The wizard detects the store plugins on your site and recommends the one it finds.*
+*Step 4. The wizard detects the store plugins on your site and recommends one. Here the Pro checkout is selected, with its note about the Checkout page.*
 
 The choices are:
 
-- **Use** a store plugin that is active on the site, such as **WooCommerce**. Each paid course gets a product in that store, and buying it enrolls the student.
-- **Rootwright checkout with Stripe or PayPal** (Pro): RootWright LMS's own checkout page, using API keys from your Stripe or PayPal dashboard.
+- **Use WooCommerce**, **Use SureCart** or another store plugin that is active on the site. The one the wizard recommends is marked **Recommended**. Pick it to see **What happens**: each paid course gets a product in that store, buying it enrolls the student, and a fully refunded order ends access to that course.
+- **Rootwright checkout with Stripe or PayPal** (Pro): RootWright LMS's own checkout page, with no store plugin, using API keys you paste from your Stripe or PayPal dashboard. Continuing creates your Checkout page unless you already have one. Checkout starts in sandbox, so no real money moves until you switch it to live.
 - **I'll only offer free courses for now**: courses stay free until you give one a price.
 
-Nothing is charged or created until you price a course.
+A line under the choices names the stores RootWright LMS also works with that are not on your site, for example "Also works with Easy Digital Downloads and FluentCart — none of them found on this site." Nothing is charged or created until you price a course. Click **Continue**, or **Skip this step**.
+
+::: pro
+**Rootwright checkout with Stripe or PayPal** needs RootWright LMS Pro. Add your keys afterwards in **Settings → Payment gateways**. The wizard calls this screen **Settings → Payments**.
+:::
 
 If you skip payments, you can connect a store later in **Settings → Checkout & stores** and **Settings → Payment gateways**. See [Payment gateways](/commerce/payment-gateways).
 
@@ -122,10 +127,32 @@ The First course step is optional. A title is enough to start. The course stays 
 
 ![The First course step with a title entered](/images/getting-started/setup-wizard-06-first-course.jpg)
 
-*Step 5. Choose **Start from scratch** or **Draft it with AI** (Pro), then click **Create draft**.*
+*Step 5. **Start from scratch** shows a preview of the empty first module.*
 
 - **Start from scratch** creates the draft. Open it in the course builder from the next screen to add sections and lessons.
-- **Draft it with AI** plans the course and writes its lessons from your description. See [Generate a course with AI](/courses/generate-with-ai).
+- **Draft it with AI** (Pro) plans the course and writes its lessons from your description. See [Draft the first course with AI](#draft-the-first-course-with-ai).
+
+Click **Create draft**, or **Skip this step**. The note "Nothing is published." is a reminder that the draft stays private.
+
+### Draft the first course with AI
+
+::: pro
+**Draft it with AI** needs RootWright LMS Pro and a connected AI provider. See [Connect an AI provider](/ai/connect-ai-provider).
+:::
+
+::: steps
+1. Enter a **Course title**.
+2. Choose **Draft it with AI**.
+3. Under **What should it teach?**, describe who it is for, what they will be able to do by the end, and the topics to cover. Once it is long enough, the field says "Good — that is enough to plan from."
+4. Pick a **Size**: **Short** (9 lessons), **Standard** (20) or **In-depth** (40).
+5. Click **Create draft**.
+:::
+
+![The First course step with Draft it with AI selected, a description and the Size choice](/images/getting-started/setup-wizard-08-ai-course.jpg)
+
+*Draft it with AI. The course builds in the background, so you can keep going with setup.*
+
+The step shows the draft's progress while it plans the course and writes the lessons. You get an email when it is ready, and **Open in builder** opens it. If no AI provider is connected, the option asks you to connect one first. See [Generate a course with AI](/courses/generate-with-ai).
 
 You can build the course later from **RootWright LMS → Courses**. See [Add a course](/courses/add-a-course).
 
@@ -135,17 +162,17 @@ The Done step lists what the wizard did, with a link for each item, and a previe
 
 ![The Done step](/images/getting-started/setup-wizard-07-done.jpg)
 
-*Step 6. **What setup did** counts the finished items. Steps you skipped are listed too, such as "Payments not chosen yet".*
+*Step 6. **What setup did** counts the finished items, for example "1 of 4 done". Steps you skipped are listed too, such as "Payments not chosen yet". **Your catalogue** previews the catalogue page.*
 
 **Next up** suggests what to do next: create your first course, customise your emails, or add an instructor. Click **Go to my dashboard** to finish. You can run setup again at any time. It never overwrites what you have.
 
 ## After the wizard
 
-Until setup is finished, the dashboard shows a **Getting started** checklist. It lists the remaining setup tasks, with a progress bar. Click **Continue** to open the next task. Once you finish the wizard, the dashboard shows your school's figures instead.
+Until every setup task is done, the dashboard shows a **Getting started** checklist. It lists the remaining tasks, such as creating your pages, choosing a store, creating a course, adding a lesson, setting a price, publishing and customising your emails, each with a button to the right screen. Until your first course is published it runs down the side of the dashboard; after that it shrinks to one line under the greeting. The checklist folds away by itself once every step is done, and you can hide it with **Customise**. See [Customise the dashboard](/getting-started/dashboard-tour#customise-the-dashboard).
 
 ![The dashboard Getting started checklist](/images/getting-started/dashboard-getting-started.jpg)
 
-*The dashboard shows a Getting started checklist with the next task.*
+*The Getting started checklist, from an earlier version of the dashboard.*
 
 ## Messages you may see
 

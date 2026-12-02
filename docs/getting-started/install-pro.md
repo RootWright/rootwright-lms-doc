@@ -3,7 +3,7 @@ title: How to install RootWright LMS Pro
 description: "Install RootWright LMS Pro after the Free plugin: upload the Pro zip, activate it and check the Pro sections in the RootWright LMS admin."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to install RootWright LMS Pro
@@ -28,12 +28,12 @@ The Plugins screen lists **RootWright LMS Pro** version 1.0.0 with the note "Req
 ## What changes after Pro is active
 
 - The RootWright LMS sidebar gains **Subscriptions** and **Course Bundles**.
-- The course editor shows the Pro sections: **Drip schedule**, **Gradebook**, **Grading**, **Q&A**, **CRM**, **Mock exams**, **Retention**, **AI audit** and **AI chat**.
+- The **Launch** step of the course builder shows the Pro options, such as **How lessons open** (drip), **Seat packs**, **Gradebook**, **Grading**, **Q&A**, **CRM** and **Mock exams** under **Optional extras**.
 - **Settings** gains the Commerce, Integrations and related Pro panels.
 
-![The course editor with the Pro sections listed in the left menu](/images/courses/pro-ai-01.jpg)
+![The Launch step of the course builder with Before you publish and Optional extras](/images/getting-started/install-pro-01-launch.jpg)
 
-*The course editor with Pro sections. Each one is tagged PRO in the menu.*
+*The Launch step of the course builder, with Pro's options under **Before you publish** and **Optional extras**.*
 
 ## Next steps
 

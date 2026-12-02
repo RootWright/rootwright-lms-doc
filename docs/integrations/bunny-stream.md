@@ -3,7 +3,7 @@ title: How to connect Bunny.net Stream in RootWright LMS
 description: "Connect Bunny.net Stream to RootWright LMS Pro: enter the API key and default library ID, switch the provider on, then upload lesson videos that students watch in Bunny's player."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-02
+last_verified: 2026-12-02
 ---
 
 # How to connect Bunny.net Stream in RootWright LMS
@@ -42,9 +42,9 @@ Bunny.net is a video provider in RootWright LMS Pro.
 5. Switch on the **Bunny.net** card.
 :::
 
-![The Stream providers screen with Bunny.net configured and switched on](/images/integrations/video-storage-02-providers.jpg)
+![The Stream providers screen with the Bunny.net, Cloudflare Stream and YouTube cards](/images/integrations/video-storage-02-providers.jpg)
 
-*Settings → Integrations → Video & storage. The Bunny.net card shows **Configured** once the settings are saved. Switch it on to use it.*
+*Settings → Integrations → Video & storage. On this test site the Bunny.net card is switched on but shows **Needs attention**: "Add the Library ID: without it no video can be listed, uploaded or played." It shows **Configured** once every setting is saved.*
 
 The settings form has no **Test connection** button. To check the setup, upload a short test video in a lesson.
 

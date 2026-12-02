@@ -3,12 +3,12 @@ title: How to add co-instructors to a course in RootWright LMS
 description: "Add co-instructors and assistant instructors to a RootWright LMS Pro course, set their commission, and allow or deny permissions on that course only."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to add co-instructors to a course in RootWright LMS
 
-A course can have more than one instructor. In RootWright LMS Pro, open the course in the course builder, click **Instructors**, then **Add Instructor**, search for the person, and choose their role and commission. You can also change what each instructor may do on this one course.
+A course can have more than one instructor. In RootWright LMS Pro, open the course in the course builder, find the **Instructors** card on **Basics**, click **Add Instructor**, search for the person, and choose their role and commission. You can also change what each instructor may do on this one course.
 
 ::: pro
 Course teams need RootWright LMS Pro.
@@ -27,9 +27,9 @@ What each role may do by default is set site-wide under **Settings → People �
 ## Add an instructor to a course
 
 ::: steps
-1. Open the course in the course builder and click **Instructors** in the left menu.
+1. Open the course in the course builder. The **Instructors** card is on the right of the **Basics** step.
 2. Click **Add Instructor**. The **Add New Instructor** panel opens.
-3. In **Search Instructors**, type a name or email and pick the person.
+3. In **Search Instructors**, type a name or email ("Type a name or email to search.") and pick the person.
 4. Choose their **Role**.
 5. Optional: enter a **Commission Rate (%)**, their share of every sale. Leave it empty for none. Only administrators can set a commission.
 6. Click **Add Instructor**. The message "*name* has been added to this course." appears.
@@ -37,9 +37,9 @@ What each role may do by default is set site-wide under **Settings → People �
 
 ![The Add New Instructor panel on the Instructors section](/images/courses/course-team-01-add.jpg)
 
-*Course builder → Instructors → Add Instructor.*
+*Basics → Instructors → Add Instructor.*
 
-Only people who are already instructors appear in the search. If the person is not an instructor yet, use **Add a WordPress user** or **create a new account** under the search box. See [Instructors](/students/instructors).
+Only people who are already instructors appear in the search. If the person is not an instructor yet, use **Add a WordPress user** or **create a new account** under the search box ("Not an instructor yet?"). See [Instructors](/students/instructors).
 
 ## Change permissions on one course
 
@@ -53,7 +53,7 @@ Each instructor follows their role's defaults. To change that for one course onl
 
 ![The Permissions on this course dialog](/images/courses/course-team-02-permissions.jpg)
 
-*Anything left on **Role default** keeps following **Settings → Instructors & permissions**.*
+*"No overrides — this instructor follows their role on this course." Anything left on **Role default** keeps following Settings → Instructors & permissions.*
 
 The permissions you can set per course:
 
@@ -76,7 +76,7 @@ The permissions you can set per course:
 
 ## Remove an instructor
 
-Click the bin icon on the instructor's row on the **Instructors** section, then confirm "Remove *name* from this course?". The message "*name* has been removed from this course." appears. A co-instructor cannot remove the lead instructor.
+Click the bin icon on the instructor's row in the **Instructors** card, then confirm "Remove *name* from this course?". The message "*name* has been removed from this course." appears. A co-instructor cannot remove the lead instructor.
 
 ## Related
 

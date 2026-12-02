@@ -3,7 +3,7 @@ title: The Lessons and Topics screens in RootWright LMS
 description: "Find, filter, add and delete lessons and topics across every course in RootWright LMS from Teaching → Courses → Lessons and Topics."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # The Lessons and Topics screens in RootWright LMS
@@ -14,21 +14,21 @@ A topic is a group of lessons inside one course, the way chapters group a book. 
 
 ## The Lessons screen
 
-![The Lessons screen with a search for wash](/images/courses/lessons-01-list.jpg)
+![The Lessons screen with the Type menu open](/images/courses/lessons-01-list.jpg)
 
-*Teaching → Courses → Lessons. The search matches lesson titles and content.*
+*Teaching → Courses → Lessons, searched for "graded", with the **Type** menu open. The search matches lesson titles and content.*
 
 | Control | What it does |
 |---|---|
 | **Search lessons** | Finds lessons by title or content. Click the **×** to clear it. |
 | **New lesson** | Opens an empty lesson in the lesson builder. |
-| Type tabs | **All**, **Text and Media**, **Video**, **Quiz**, **Question** and **Assignment** show only lessons of that type. |
+| **Type** | **All**, **Text and Media**, **Video**, **Quiz**, **Question**, **Assignment**, **SCORM package** (Pro) and **Exam** show only lessons of that type, with a count. |
 | **Sorted: Date added** | Sorts newest first or oldest first. |
 | **Access** | Shows **All lessons**, only **Public** lessons, or only **Locked** lessons. When a filter is on, the button shows its name. |
 | **Edit** | Opens the lesson in the lesson builder. |
 | Bin icon | Deletes the lesson, after you confirm. |
 
-Each row shows the lesson's **Type** and its **Access**: **Locked** lessons need enrolment. **Public** lessons can be seen by visitors before they enrol. You set both in the lesson builder. See [Lessons](/learning/lessons).
+Each row shows the lesson's **Type** (for example "Text & media") and its **Access**: **Locked** lessons need enrolment. **Public** lessons can be seen by visitors before they enrol. You set both in the lesson builder. See [Lessons](/learning/lessons).
 
 When nothing matches, the screen says "No lessons match". Click **Clear filters** to show every lesson again.
 
@@ -36,12 +36,12 @@ When nothing matches, the screen says "No lessons match". Click **Clear filters*
 
 ![The Topics screen with a search for Module](/images/courses/topics-01-list.jpg)
 
-*Teaching → Courses → Topics. Each row shows the course the topic belongs to and how many lessons it holds.*
+*Teaching → Courses → Topics, searched for "Core techniques". Each row shows the course the topic belongs to and how many lessons it holds.*
 
 | Control | What it does |
 |---|---|
 | **Search topics** | Finds topics by title. |
-| **All courses** | Shows only the topics of one course. |
+| **All courses** | Pick a course to show only its topics. |
 | **New topic** | Opens the **New topic** dialog. |
 | **Edit** | Changes the topic's title, course or description. |
 | Bin icon | Deletes the topic, after you confirm. |
@@ -51,14 +51,14 @@ When nothing matches, the screen says "No lessons match". Click **Clear filters*
 ::: steps
 1. Go to **Teaching → Courses → Topics** and click **New topic**.
 2. Enter a **Title**.
-3. Under **Add to course**, search for and pick the course. A topic lives inside one course.
+3. Under **Add to course**, search for and pick the course ("Search or pick a course"). "Topics live inside one course. Pick the one this belongs to."
 4. Optional: add a **Description** of up to 255 characters.
 5. Click **Create topic**.
 :::
 
 ![The New topic dialog](/images/courses/topics-02-new-topic.jpg)
 
-*The New topic dialog.*
+*The **New topic** dialog. The description is "Optional, 255 characters max."*
 
 The topic appears in the course's **Curriculum** in the course builder, ready to hold lessons.
 

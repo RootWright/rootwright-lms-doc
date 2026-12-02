@@ -3,7 +3,7 @@ title: How to design the course page layout in RootWright LMS
 description: "Change the layout of every course page at once in RootWright LMS: the Single Course template in the Site Editor on block themes, or Course Page Layout on classic themes."
 plan: Free
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-11-03
+last_verified: 2026-12-02
 ---
 
 # How to design the course page layout in RootWright LMS
@@ -21,7 +21,7 @@ RootWright LMS adds its own templates to the Site Editor. They are listed under 
 
 ![The RootWright LMS templates in the Site Editor](/images/courses/course-page-layout-01-templates.jpg)
 
-*Appearance → Editor → Templates → RootWright LMS, on Twenty Twenty-Five.*
+*Appearance → Editor → Templates → RootWright LMS, on the test site's block theme.*
 
 ::: steps
 1. Go to **Appearance → Editor**, then **Templates**.
@@ -60,7 +60,7 @@ Classic themes have no Site Editor, so RootWright LMS keeps the layout in a hidd
 
 ![The Course Page Layout screen before setup](/images/courses/course-page-layout-02-classic.jpg)
 
-*RootWright LMS → Course Page Layout on a classic theme, before the first setup.*
+*RootWright LMS → Course Page Layout on a classic theme, before the first setup. Captured on an earlier version: the test site now runs a block theme, so this screen was not rechecked.*
 
 After the first time, **Course Page Layout** opens the editor straight away.
 
