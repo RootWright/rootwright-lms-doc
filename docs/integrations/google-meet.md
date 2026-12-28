@@ -3,7 +3,7 @@ title: How to connect Google Meet to RootWright LMS
 description: "Connect Google Meet to RootWright LMS Pro: create a Google OAuth client, add the redirect URI, enter the Client ID and secret, click Connect, then add Meet links to lessons."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to connect Google Meet to RootWright LMS
@@ -55,27 +55,13 @@ You can use the same OAuth client for YouTube and Google Drive. You still enter 
 
 *Settings → Integrations → Meetings → Google Meet, before it is switched on. **Connect Google account** stays disabled until you save the Client ID and Client secret: "Enter the Client ID and secret above, then save."*
 
-::: todo Screenshot to add
-**What:** Google's consent screen with the calendar events permission listed.
+![Google's example consent screen asking for Google Calendar access](/images/integrations/google-meet-02-consent.jpg){width=360}
 
-**How to get there:** Click **Connect Google account** on a site with a public domain and capture the Google screen that lists the Calendar events permission. Crop out your email address.
+*Google's own example of a consent screen. Yours shows your app's name and one permission, for Google Calendar events. It does not ask for Gmail. Image: [Google](https://developers.google.com/identity/protocols/oauth2/resources/granular-permissions), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped, with account details blurred.*
 
-**Save as:** `docs/public/images/integrations/google-meet-02-consent.jpg` (1440×900 window, JPG)
+![The Google Meet screen after connecting](/images/integrations/google-meet-03-connected.jpg)
 
-**Then:** replace this box with:
-`![Google's consent screen asking for calendar events access](/images/integrations/google-meet-02-consent.jpg)`
-:::
-
-::: todo Screenshot to add
-**What:** The **Google Meet** card after connecting, with **Enable Google Meet** switched on.
-
-**How to get there:** Settings → Integrations → Meetings → Google Meet, once Google returns you to the site. **Enable Google Meet** should be on.
-
-**Save as:** `docs/public/images/integrations/google-meet-03-connected.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![The Google Meet screen after connecting](/images/integrations/google-meet-03-connected.jpg)`
-:::
+*The **Google Meet** screen once the account is connected, shown here with example values.*
 
 RootWright LMS stores the refresh token that Google returns, as a secret setting.
 
@@ -87,44 +73,31 @@ The **Google account** section says meetings are created on this account's calen
 
 Click **Disconnect** on the **Google Meet** card. RootWright LMS revokes the token at Google and removes it from your site. Google Meet then stops working in lessons until you connect again. Meetings that already exist in Google Calendar stay there. Delete them from Google Calendar if you no longer need them.
 
-::: todo Screenshot to add
-**What:** The **Google Meet** card with the **Disconnect** button.
+![The Google account section with the Disconnect button](/images/integrations/google-meet-04-disconnect.jpg)
 
-**How to get there:** Same screen, cropped to the **Google account** section so the **Disconnect** button is clear. Crop out the account email.
-
-**Save as:** `docs/public/images/integrations/google-meet-04-disconnect.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![The Google account section with the Disconnect button](/images/integrations/google-meet-04-disconnect.jpg)`
-:::
+***Disconnect** is in the **Google account** row.*
 
 ## Add a Meet link to a lesson
 
 ::: steps
-1. Open the lesson in the lesson builder. Click **Add a block**, then **Live Meeting**.
+1. Open the lesson in the lesson builder. Next to **Add material**, click **Live meeting**.
 2. Choose **Google Meet** as the provider. It appears only when the connection is complete and **Enable Google Meet** is switched on.
 3. Enter the topic, the start time and the duration. Google keeps the first 250 characters of the topic. RootWright LMS sends the start time in UTC. The duration is 60 minutes by default.
-4. Leave the block in place. The meeting is attached to the lesson as soon as it is created, so you do not need to click **Save lesson** for it.
+4. Check **Meeting options**. They start from your defaults, and you can change them for this lesson.
+5. Click **Create meeting**. The meeting is attached to the lesson as soon as it is created, so you do not need to save the lesson for it.
 :::
 
-::: todo Screenshot to add
-**What:** The **Live Meeting** block in the lesson builder with **Google Meet** selected.
+![The Live meeting block with Google Meet selected](/images/integrations/google-meet-05-live-meeting-block.jpg)
 
-**How to get there:** Open a lesson in the lesson builder → **Add a block** → **Live Meeting** → choose **Google Meet**.
-
-**Save as:** `docs/public/images/integrations/google-meet-05-live-meeting-block.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![The Live Meeting block with Google Meet selected](/images/integrations/google-meet-05-live-meeting-block.jpg)`
-:::
+*The **Live meeting** block with **Google Meet** as the provider, before you click **Create meeting**.*
 
 When you add the meeting, RootWright LMS creates an event on the primary calendar of the connected account and attaches a Google Meet video call to it. The lesson then shows the Meet link to students. RootWright LMS does not invite students to the calendar event. Students join from the lesson.
 
-Each lesson holds one meeting. To change it, delete the meeting first, then create a new one.
+Each lesson holds one meeting. To change its topic, time, duration or options, click **Edit** in the **Live meeting** block, then **Save changes**.
 
 ## Delete a meeting
 
-Delete the meeting from the **Live Meeting** block in the lesson builder.
+In the lesson builder, click **Delete** in the **Live meeting** block.
 
 - RootWright LMS deletes the calendar event. Google then retires the Meet link.
 - If Google refuses the delete, RootWright LMS still removes the meeting from the lesson. The calendar event stays in Google Calendar. Delete it there too.

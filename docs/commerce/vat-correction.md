@@ -3,7 +3,7 @@ title: How to correct VAT on an order with a late VAT ID in RootWright LMS
 description: "Refund the VAT on an EU order in RootWright LMS Pro when the buyer sends a valid VAT ID after paying: the Correct VAT dialog, reverse-charge credit notes, and renewals billed without VAT."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to correct VAT on an order with a late VAT ID in RootWright LMS
@@ -28,11 +28,13 @@ The **Correct VAT** button shows on an order only when all of these are true. Ot
 
 ## Correct the VAT on an order
 
-::: todo Screenshot to add
-**What:** The **Correct VAT with a VAT ID** dialog on an order, with the VAT ID, country, company and address fields, and the table of charges with **Total to refund**.
+![An EU order with the Correct VAT button](/images/commerce/vat-correction-01-order.jpg)
 
-**How to get there:** Commerce → Orders → an EU order paid through Stripe or PayPal with VAT charged, from a buyer outside your own country. Click **Correct VAT**. The test site has no order with VAT charged, so the button does not show there.
-:::
+*An order that can be corrected, shown here with example data. **Correct VAT** is next to **Refund**.*
+
+![The Correct VAT with a VAT ID dialog](/images/commerce/vat-correction-02-dialog.jpg)
+
+*The **Correct VAT with a VAT ID** dialog, with the charges and the **Total to refund** at the bottom.*
 
 ::: steps
 1. Go to **Commerce → Orders** and open the order.

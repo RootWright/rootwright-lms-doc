@@ -3,7 +3,7 @@ title: How to lock skills until learners master the ones before them
 description: "Use the Learning path in a RootWright LMS course to group lessons into skills, say which skill comes after which, and keep a skill locked until the learner has mastered what comes first."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to lock skills until learners master the ones before them
@@ -44,7 +44,7 @@ A lesson already used by another skill shows **In** *skill name* and cannot be t
 
 | Setting | What a learner who is not ready gets |
 |---|---|
-| **Lock until ready** on | The skill's lessons stay locked. The lesson reads "This lesson opens once you have learned: *skill name*." |
+| **Lock until ready** on | The skill's lessons show a padlock in the course outline and do not open. Hovering over one shows "This lesson opens once you have learned: *skill name*." |
 | **Lock until ready** off | The lessons open. A notice reads "This lesson builds on *skill name*. You can read it now, but it is best learned after." with a **See the skill map** link. |
 
 - A skill with nothing under **Comes after** is open from the start.
@@ -55,9 +55,9 @@ A lesson already used by another skill shows **In** *skill name* and cannot be t
 
 *With **Lock until ready** off, the exam opens and the notice reads "This lesson builds on Mix clean colours. You can read it now, but it is best learned after."*
 
-::: todo Screenshot to add
-A locked lesson, with **Lock until ready** on. The demo course on the test site has the lock off, so the locked state was not captured. Its message is from the plugin code (`app/Services/SkillMap/SkillGate.php`).
-:::
+![A locked lesson in the learner's course outline](/images/quizzes/mastery-gating-04-locked-lesson.jpg)
+
+*With **Lock until ready** on, the exam has a padlock in the course outline. Opening it from a direct link shows the course overview and the message.*
 
 ## Check it as learners will see it
 

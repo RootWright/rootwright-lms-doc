@@ -3,7 +3,7 @@ title: How to connect Cloudflare Stream in RootWright LMS
 description: "Connect Cloudflare Stream to RootWright LMS Pro: enter the account ID, a Stream API token and the customer subdomain, switch the provider on, then upload lesson videos."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to connect Cloudflare Stream in RootWright LMS
@@ -21,6 +21,10 @@ Cloudflare Stream is a video provider in RootWright LMS Pro.
 - An **API token** with **Stream:Read** and **Stream:Edit** for this account. Create it at `dash.cloudflare.com/profile/api-tokens`. Use a scoped token, not the Global API Key.
 - Your **customer subdomain**, for example `customer-a1b2c3d4.cloudflarestream.com`. Cloudflare shows it in any video's embed code.
 
+![Cloudflare's Account Details box with the copy button next to Account ID](/images/integrations/cloudflare-account-id-01.jpg){width=420}
+
+*Cloudflare also shows the **Account ID** on the **Workers & Pages** overview page. Click the copy button next to it. Image: [Cloudflare](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the ID blurred.*
+
 ## Connection fields
 
 | Field | Required | What it does |
@@ -34,7 +38,7 @@ Cloudflare Stream is a video provider in RootWright LMS Pro.
 
 ::: steps
 1. In WordPress, go to **Settings → Integrations → Video & storage**.
-2. On the **Cloudflare Stream** card, click the edit icon.
+2. On the **Cloudflare Stream** card, click **Set up**, or **Edit** if it already has settings.
 3. In **Cloudflare Stream settings**, enter the **Account ID**, the **API Token** and the **Customer Subdomain**.
 4. Leave **Upload as signed-URL only** off unless you have set up signing keys.
 5. Click **Save**.
@@ -50,21 +54,15 @@ The settings form has no **Test connection** button. To check the setup, upload 
 ## Upload a lesson video
 
 ::: steps
-1. Open the lesson in the lesson builder and choose the **Video with Caption** lesson type.
-2. Upload a file, or pick a video that already exists in the video picker.
-3. Wait for the video to finish encoding. The picker shows the video as not ready until Cloudflare has encoded it.
+1. Open the lesson in the lesson builder. Choose the **Video with Caption** lesson type, or click **Video** next to **Add material**.
+2. In the **Video** block, click **Stream library**, then **Cloudflare Stream**.
+3. Click **Upload video** to add a new video, or click a video that is already listed.
+4. After an upload, wait for the video to finish encoding. The library marks it **Processing…** until Cloudflare has encoded it.
 :::
 
-::: todo Screenshot to add
-**What:** The video picker in a **Video with Caption** lesson with a Cloudflare Stream video listed.
+![The Stream library with Cloudflare Stream videos listed](/images/integrations/cloudflare-stream-02-video-picker.jpg)
 
-**How to get there:** Open a **Video with Caption** lesson in the lesson builder and open the video picker after uploading one short test video.
-
-**Save as:** `docs/public/images/integrations/cloudflare-stream-02-video-picker.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![The video picker with a Cloudflare Stream video listed](/images/integrations/cloudflare-stream-02-video-picker.jpg)`
-:::
+***Stream library** with **Cloudflare Stream** selected, shown here with example videos. A video that is still encoding is marked **Processing…***
 
 Cloudflare uploads go in a single request. The file is limited by PHP's upload limit on your host. For larger videos, use [Bunny.net](/integrations/bunny-stream), which uploads in chunks.
 

@@ -3,7 +3,7 @@ title: How to connect Bunny.net Stream in RootWright LMS
 description: "Connect Bunny.net Stream to RootWright LMS Pro: enter the API key and default library ID, switch the provider on, then upload lesson videos that students watch in Bunny's player."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to connect Bunny.net Stream in RootWright LMS
@@ -18,7 +18,7 @@ Bunny.net is a video provider in RootWright LMS Pro.
 
 - A Bunny.net account with at least one **Stream** video library.
 - The library's **API key**. Find it in the Bunny Stream dashboard at `panel.bunny.net/stream`.
-- The library's **Library ID**.
+- The library's **Library ID**. Bunny shows where both values are in [Stream authentication](https://bunny.net/docs/stream/authentication).
 - Optional: the CDN hostname and Pull Zone ID for the library's pull zone.
 
 ## Connection fields
@@ -36,7 +36,7 @@ Bunny.net is a video provider in RootWright LMS Pro.
 
 ::: steps
 1. In WordPress, go to **Settings → Integrations → Video & storage**.
-2. On the **Bunny.net** card, click the edit icon.
+2. On the **Bunny.net** card, click **Set up**, or **Edit** if it already has settings.
 3. In **Bunny.net settings**, enter the **API Key** and the **Default Library ID**. Fill in the optional fields if you need them.
 4. Leave **Enable CDN Caching** on, and click **Save**.
 5. Switch on the **Bunny.net** card.
@@ -51,25 +51,19 @@ The settings form has no **Test connection** button. To check the setup, upload 
 ## Upload a lesson video
 
 ::: steps
-1. Open the lesson in the lesson builder and choose the **Video with Caption** lesson type.
-2. Upload a file, or pick a video that already exists in the video picker.
-3. Wait for the upload to finish. Bunny then encodes the video. Students can watch it once encoding is done.
+1. Open the lesson in the lesson builder. Choose the **Video with Caption** lesson type, or click **Video** next to **Add material**.
+2. In the **Video** block, click **Stream library**, then **Bunny Stream**.
+3. Click **Upload video** to add a new video, or click a video that is already listed.
+4. After an upload, wait for the upload to finish. Bunny then encodes the video. Students can watch it once encoding is done.
 :::
 
 The browser uploads the file straight to Bunny in chunks, using Bunny's upload endpoint. A large video does not pass through your WordPress server.
 
 For the upload size limit and the accepted formats, see [Video & storage](/integrations/video-storage).
 
-::: todo Screenshot to add
-**What:** The video picker in a **Video with Caption** lesson, with the upload control and an existing Bunny video listed.
+![The Stream library with Bunny videos listed](/images/integrations/bunny-stream-02-video-picker.jpg)
 
-**How to get there:** Open a **Video with Caption** lesson in the lesson builder and open the video picker after one test video has finished encoding.
-
-**Save as:** `docs/public/images/integrations/bunny-stream-02-video-picker.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![The video picker with a Bunny video listed](/images/integrations/bunny-stream-02-video-picker.jpg)`
-:::
+***Stream library** with **Bunny Stream** selected, shown here with example videos. The **Library** buttons switch between your Bunny libraries.*
 
 ## Choose a library for a course
 

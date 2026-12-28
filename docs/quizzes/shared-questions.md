@@ -3,7 +3,7 @@ title: How to share quiz questions between lessons in RootWright LMS
 description: "Share the same quiz questions across lessons in RootWright LMS: import them with Share them, see which lessons use a question, and what happens when a teacher may not edit every lesson."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to share quiz questions between lessons in RootWright LMS
@@ -64,9 +64,9 @@ On a read-only question:
 
 If a teacher's save still includes a locked question, RootWright LMS keeps that question as it was and leaves its content alone.
 
-::: todo Screenshot to add
-The read-only view of a locked shared question. It shows only for a teacher who cannot edit one of the lessons; administrators never see it, and the test site has no such teacher on the demo courses. The behaviour above is from the plugin code (`app/Policies/LessonPolicy.php` `sharedQuestionsLocked()`, `QuestionParts.jsx` `SharedNote`).
-:::
+![A shared question that a teacher can only read](/images/quizzes/shared-questions-03-read-only.jpg)
+
+*A read-only shared question, with the lock and its note. The question text and answers are turned off.*
 
 ## FAQ
 
