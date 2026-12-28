@@ -32,6 +32,14 @@ Live meetings require RootWright LMS Pro.
 4. Copy the **Account ID**, **Client ID** and **Client secret** from the app's credentials. You need all three.
 :::
 
+![Zoom's dialog for choosing the kind of app, with Server to Server OAuth App in the middle](/images/integrations/zoom-06-app-type.jpg){width=480}
+
+*Step 1: choose **Server to Server OAuth App**. Image: [Zoom](https://github.com/zoom/server-to-server-oauth-token), [MIT licence](/images/third-party-licenses.txt){target="_blank"}, cropped.*
+
+![The Scopes page of a Zoom app with the Add scopes button](/images/integrations/zoom-07-scopes.jpg)
+
+*Step 2: open **Scopes** in the menu and click **Add scopes**. This is Zoom's example of another app type, so your menu has fewer items, and the scopes to add are the ones in step 2, not the ones shown. Image: [Zoom](https://github.com/zoom/rtms-samples), [MIT licence](/images/third-party-licenses.txt){target="_blank"}, cropped, with the Client ID blurred.*
+
 Zoom documents these screens in [Create a Server-to-Server OAuth app](https://developers.zoom.us/docs/internal-apps/create/).
 
 ## Connect Zoom to the site
