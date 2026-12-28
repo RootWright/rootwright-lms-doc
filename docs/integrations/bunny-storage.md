@@ -18,10 +18,14 @@ Bunny.net Storage is part of RootWright LMS Pro.
 
 ## Before you start
 
-- A Bunny.net **storage zone**, created in the Bunny dashboard at `panel.bunny.net/storage`.
-- The zone's **Access Key**, the storage zone password shown under **FTP & API Access**. This is not your account API key. Bunny shows the screen in its [storage quickstart](https://bunny.net/docs/storage/quickstart).
+- A Bunny.net **storage zone**, created in the Bunny dashboard at `dash.bunny.net/storage`.
+- The zone's **Access Key**, the storage zone password. In Bunny, open the zone and click **Access**, then copy **Password** under **Access Key**. Do not use the read-only password: uploads need the full one. This is not your account API key. Bunny shows the screen in its [storage quickstart](https://bunny.net/docs/storage/quickstart).
 - The region the storage zone was created in.
 - Optional: a **pull zone** for the storage zone, if you want files served from Bunny's CDN.
+
+![The Access page of a Bunny storage zone, with the Password field under Access Key](/images/integrations/bunny-storage-03-access-key.jpg)
+
+*In Bunny, the zone's **Access** page. Copy **Password** with the copy button, and paste it into **Access Key** in RootWright LMS. The keys and the endpoint are hidden here.*
 
 ## Connection fields
 
@@ -29,7 +33,7 @@ Bunny.net Storage is part of RootWright LMS Pro.
 |---|---|---|
 | **Storage Zone** | Yes | The name of your storage zone. |
 | **Access Key** | Yes | The zone password. The field is a password field. |
-| **Region** | No | The region the zone was created in. Choose the same region, or requests are rejected as if the key were wrong. The default is Falkenstein, DE. |
+| **Region** | No | The region the zone was created in. Choose the same region, or requests are rejected as if the key were wrong. The default is Falkenstein, DE, which Bunny's dashboard now calls **Frankfurt, DE**. |
 | **CDN Hostname** | No | A pull zone hostname, such as `my-zone.b-cdn.net`. Without one, files are still served through your site with an access check, but not from the CDN. |
 
 Do not enter the storage endpoint that Bunny shows, such as `storage.bunnycdn.com/...`. That address only answers to an API key.
