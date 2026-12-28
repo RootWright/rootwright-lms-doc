@@ -3,7 +3,7 @@ title: How to add and grade assignments in RootWright LMS
 description: "Add an assignment lesson in RootWright LMS, set points and how students answer, see what students submit, then grade it or return it for revision."
 plan: Free + Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to add and grade assignments in RootWright LMS
@@ -67,9 +67,9 @@ In the course player, the student sees the points, your instructions and a **You
 2. They click **Save draft** to keep working later, or **Submit for review** to hand it in.
 :::
 
-::: todo Screenshot to add
-The student's submission form. On the test site, the only demo learner in an assignment course has already been graded, so the form is not shown.
-:::
+![The Your submission form with a written answer and a link](/images/quizzes/assignments-04-submission-form.jpg)
+
+*The student's **Your submission** form, with **Save draft** and **Submit for review**.*
 
 After they submit, the lesson shows **Submitted** and "awaiting review", with a copy of what they sent. Once you grade it, **Your submission** shows **Graded**, **Your score**, the date it was graded, your **Instructor feedback** and **What you sent**.
 

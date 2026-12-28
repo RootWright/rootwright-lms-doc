@@ -3,7 +3,7 @@ title: How to connect Zoom to RootWright LMS
 description: "Connect Zoom to RootWright LMS Pro: create a Server-to-Server OAuth app, paste its Account ID, Client ID and Client secret, enable Zoom, then add live meetings to lessons."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to connect Zoom to RootWright LMS
@@ -32,6 +32,8 @@ Live meetings require RootWright LMS Pro.
 4. Copy the **Account ID**, **Client ID** and **Client secret** from the app's credentials. You need all three.
 :::
 
+Zoom documents these screens in [Create a Server-to-Server OAuth app](https://developers.zoom.us/docs/internal-apps/create/).
+
 ## Connect Zoom to the site
 
 ::: steps
@@ -45,38 +47,25 @@ The **Zoom account** section below the fields fills in once the three IDs are sa
 
 Zoom becomes available in the lesson builder only when the card is enabled and all three values are saved. If you leave one empty, Zoom does not appear in the provider list.
 
-::: todo Screenshot to add
-**What:** The Zoom card on **Settings → Integrations → Meetings** with **Enable Zoom** on and the three fields filled in. Hide the Client secret.
+![The Zoom card with Enable Zoom on and the three IDs saved](/images/integrations/zoom-02-enabled.jpg)
 
-**How to get there:** Settings → Integrations → Meetings, after you save the Account ID, Client ID and Client secret and switch on **Enable Zoom**. Blur or crop out the Client secret.
-
-**Save as:** `docs/public/images/integrations/zoom-02-enabled.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![The Zoom card with Enable Zoom on and the three IDs saved](/images/integrations/zoom-02-enabled.jpg)`
-:::
+*The Zoom card once the three IDs are saved, shown here with example values. It reads **Connected**, and **Zoom account** shows your plan.*
 
 ## Add a meeting to a lesson
 
 ::: steps
-1. Open the lesson in the lesson builder. Click **Add a block**, then **Live Meeting**.
+1. Open the lesson in the lesson builder. Next to **Add material**, click **Live meeting**.
 2. Choose **Zoom** as the provider. The Live Meeting block shows Zoom only after Zoom is enabled and all three values are saved.
 3. Enter the topic, the start time and the duration. Zoom keeps the first 200 characters of the topic. RootWright LMS sends the start time to Zoom in UTC. The duration is 60 minutes by default.
-4. Leave the block in place. The meeting is attached to the lesson as soon as it is created, so you do not need to click **Save lesson** for it.
+4. Check **Meeting options**. They start from your defaults, and you can change them for this lesson.
+5. Click **Create meeting**. The meeting is attached to the lesson as soon as it is created, so you do not need to save the lesson for it.
 :::
 
-::: todo Screenshot to add
-**What:** The **Live Meeting** block in the lesson builder with **Zoom** selected, showing the topic, start time and duration fields.
+![The Live meeting block with Zoom selected](/images/integrations/zoom-03-live-meeting-block.jpg)
 
-**How to get there:** Open any lesson in the lesson builder → **Add a block** → **Live Meeting** → choose **Zoom**. Show the topic, start time and duration fields before you create the meeting.
+*The **Live meeting** block with **Zoom** as the provider, before you click **Create meeting**.*
 
-**Save as:** `docs/public/images/integrations/zoom-03-live-meeting-block.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![The Live Meeting block with Zoom selected](/images/integrations/zoom-03-live-meeting-block.jpg)`
-:::
-
-Students see the join link in the lesson. Zoom's host start link is not shown in the lesson, so start the meeting from your Zoom account.
+Students join from the lesson and never see Zoom's host link. Right after you create the meeting, the block shows a **Start as host** button. Once you reload the page the button is gone, so start the meeting from your Zoom account.
 
 Each lesson holds one meeting. If you try to create a second one, RootWright LMS stops and shows the message below. To change the meeting's topic, time, duration or options, click **Edit** in the **Live Meeting** block, then **Save changes**.
 
@@ -101,18 +90,11 @@ RootWright LMS always creates a scheduled meeting, sends the start time in UTC, 
 
 ## Delete a meeting
 
-Delete the meeting from the **Live Meeting** block in the lesson builder.
+In the lesson builder, click **Delete** in the **Live meeting** block.
 
-::: todo Screenshot to add
-**What:** The **Live Meeting** block with an existing Zoom meeting, showing where the delete control is.
+![A lesson with a Zoom meeting attached](/images/integrations/zoom-04-meeting-created.jpg)
 
-**How to get there:** The same **Live Meeting** block after you create a test meeting. Make sure the delete control is in the frame.
-
-**Save as:** `docs/public/images/integrations/zoom-04-meeting-created.jpg` (1440×900 window, JPG)
-
-**Then:** replace this box with:
-`![A lesson with a Zoom meeting attached](/images/integrations/zoom-04-meeting-created.jpg)`
-:::
+*The block right after you create a meeting. **Delete** is the last button.*
 
 - RootWright LMS deletes the meeting from Zoom and removes it from the lesson.
 - If Zoom refuses the delete, for example because the credentials have expired, RootWright LMS still removes the meeting from the lesson. The meeting stays in Zoom. Delete it in the Zoom dashboard too.

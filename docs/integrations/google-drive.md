@@ -3,7 +3,7 @@ title: How to attach Google Drive files to lessons
 description: "Attach course material from Google Drive in RootWright LMS Pro: create a Google OAuth client, connect your Google account, set a root folder, then attach files to lessons."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to attach Google Drive files to lessons
@@ -29,7 +29,6 @@ Google Drive storage is part of RootWright LMS Pro.
 | **Client secret** | Yes | The secret from the same client. The field is a password field. |
 | **Refresh token** | Set by Connect | Filled in when you click **Connect Google Drive**. On a local site, paste one by hand instead. |
 | **Root folder ID** | No | Browse starts in this folder instead of My Drive. The last part of the folder's URL in Drive. Worth setting, so a teacher picks attachments from one folder rather than the whole Drive. |
-| **Active** | No | Switches this driver on. |
 
 ## Set up the Google connection
 
@@ -45,6 +44,10 @@ Google Drive storage is part of RootWright LMS Pro.
 :::
 
 Google asks for two permissions. **drive.readonly** lets RootWright LMS browse your Drive. **drive.file** lets it upload files, and it only reaches files that the app creates or opens.
+
+![Google's example consent screen asking for Google Drive access](/images/integrations/google-drive-03-consent.jpg){width=360}
+
+*Google's own example of a consent screen. Yours shows your app's name and the two Drive permissions above. Tick both. Image: [Google](https://developers.google.com/identity/protocols/oauth2/resources/granular-permissions), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped, with account details blurred.*
 
 ![The Google Drive settings form](/images/integrations/google-drive-01-settings.jpg)
 
@@ -62,17 +65,22 @@ If your OAuth consent screen is set to **External**, publish it to **Production*
 
 ## Attach a Drive file to a lesson
 
-Open a lesson in the lesson builder, add an **Attach File** block, and choose the file from Drive. Browse starts in the root folder, if you set one. The file stays in Drive.
+::: steps
+1. Open the lesson in the lesson builder. Next to **Add material**, click **File**.
+2. In the **Attach File** block, click the **Google Drive** tab. The tab shows only while Google Drive is set up and switched on.
+3. To add a new file, click **Upload files** or **Upload folder**. To use one that is already there, open its folder.
+4. Click **Attach** on the file.
+5. Click **Save**.
+:::
 
-::: todo Screenshot to add
-**What:** The file picker in the **Attach File** block, showing Drive folders.
+Browse starts in the root folder, if you set one. The file stays in Drive.
 
-**How to get there:** Open a lesson in the lesson builder → add an **Attach File** block → open the Drive picker so your root folder is shown.
+![The Attach File block listing Google Drive folders and files](/images/integrations/google-drive-02-file-picker.jpg)
 
-**Save as:** `docs/public/images/integrations/google-drive-02-file-picker.jpg` (1440×900 window, JPG)
+*The **Google Drive** tab in the **Attach File** block, shown here with example folders and files.*
 
-**Then:** replace this box with:
-`![The Attach File picker showing Google Drive folders](/images/integrations/google-drive-02-file-picker.jpg)`
+::: tip The notice under the file list
+The picker says "Anyone with the link can open them". The link learners get in the lesson checks enrolment.
 :::
 
 ## Disconnect

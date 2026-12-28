@@ -3,7 +3,7 @@ title: How to store course files in Bunny.net Storage
 description: "Attach course files in RootWright LMS Pro from a Bunny.net storage zone: enter the storage zone name, zone access key and region, optionally add a CDN hostname, then switch the driver on."
 plan: Pro
 tested_with: RootWright LMS 1.0.0 (Free), 1.0.0 (Pro)
-last_verified: 2026-12-02
+last_verified: 2026-12-28
 ---
 
 # How to store course files in Bunny.net Storage
@@ -19,7 +19,7 @@ Bunny.net Storage is part of RootWright LMS Pro.
 ## Before you start
 
 - A Bunny.net **storage zone**, created in the Bunny dashboard at `panel.bunny.net/storage`.
-- The zone's **Access Key**, the storage zone password shown under **FTP & API Access**. This is not your account API key.
+- The zone's **Access Key**, the storage zone password shown under **FTP & API Access**. This is not your account API key. Bunny shows the screen in its [storage quickstart](https://bunny.net/docs/storage/quickstart).
 - The region the storage zone was created in.
 - Optional: a **pull zone** for the storage zone, if you want files served from Bunny's CDN.
 
@@ -31,7 +31,6 @@ Bunny.net Storage is part of RootWright LMS Pro.
 | **Access Key** | Yes | The zone password. The field is a password field. |
 | **Region** | No | The region the zone was created in. Choose the same region, or requests are rejected as if the key were wrong. The default is Falkenstein, DE. |
 | **CDN Hostname** | No | A pull zone hostname, such as `my-zone.b-cdn.net`. Without one, files are still served through your site with an access check, but not from the CDN. |
-| **Active** | No | Switches this driver on. |
 
 Do not enter the storage endpoint that Bunny shows, such as `storage.bunnycdn.com/...`. That address only answers to an API key.
 
@@ -39,11 +38,13 @@ Do not enter the storage endpoint that Bunny shows, such as `storage.bunnycdn.co
 
 ::: steps
 1. In WordPress, go to **Settings → Integrations → Video & storage**, then click **File storage** in the sidebar.
-2. On the **Bunny.net Storage** card, click the edit icon.
+2. On the **Bunny.net Storage** card, click **Set up**. After the first save, this button reads **Edit**.
 3. In **Bunny.net Storage settings**, enter the **Storage Zone** and **Access Key**.
 4. Choose the **Region** the zone was created in.
 5. Optional: enter the **CDN Hostname** of the pull zone.
-6. Click **Save**, then switch on the **Bunny.net Storage** card.
+6. Click **Test connection** to check the values before you save them.
+7. Click **Save**. The card now reads **Configured** and shows a switch.
+8. Turn the switch on.
 :::
 
 ![The File storage screen with three storage providers, all not configured](/images/integrations/file-storage-01-providers.jpg)
@@ -52,17 +53,22 @@ Do not enter the storage endpoint that Bunny shows, such as `storage.bunnycdn.co
 
 ## Attach a file to a lesson
 
-Open a lesson in the lesson builder, add an **Attach File** block, and choose the file. The file stays in the storage zone. Learners who are enrolled can download it from the lesson.
+::: steps
+1. Open the lesson in the lesson builder. Next to **Add material**, click **File**.
+2. In the **Attach File** block, click the **Bunny.net Storage** tab. The tab shows only while Bunny.net Storage is set up and switched on.
+3. To add a new file, click **Upload files** or **Upload folder**. To use one that is already there, open its folder.
+4. Click **Attach** on the file.
+5. Click **Save**.
+:::
 
-::: todo Screenshot to add
-**What:** The **Attach File** block in the lesson builder with a file from Bunny.net Storage attached.
+The file stays in the storage zone. Enrolled learners can download it from the lesson.
 
-**How to get there:** Open a lesson in the lesson builder → add an **Attach File** block → upload a small PDF to Bunny.net Storage.
+![The Attach File block listing files in Bunny.net Storage](/images/integrations/bunny-storage-02-attach-file.jpg)
 
-**Save as:** `docs/public/images/integrations/bunny-storage-02-attach-file.jpg` (1440×900 window, JPG)
+*The **Bunny.net Storage** tab lists the folders and files in your storage zone, shown here with example files.*
 
-**Then:** replace this box with:
-`![An Attach File block with a file stored in Bunny.net Storage](/images/integrations/bunny-storage-02-attach-file.jpg)`
+::: tip The notice under the file list
+The picker says "Anyone with the link can open them". That applies to a file's public CDN address. The link learners get in the lesson checks enrolment.
 :::
 
 ## Messages you may see
