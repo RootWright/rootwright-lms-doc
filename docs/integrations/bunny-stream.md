@@ -17,9 +17,13 @@ Bunny.net is a video provider in RootWright LMS Pro.
 ## Before you start
 
 - A Bunny.net account with at least one **Stream** video library.
-- The library's **API key**. Find it in the Bunny Stream dashboard at `panel.bunny.net/stream`.
-- The library's **Library ID**. Bunny shows where both values are in [Stream authentication](https://bunny.net/docs/stream/authentication).
+- The library's **API key**. In Bunny, go to `dash.bunny.net/stream`, open the library and click **API**, then copy **API Key**. Do not use the read-only key: uploads need the full one.
+- The library's **Library ID**, shown as **Video library ID** on the same page. Bunny shows where both values are in [Stream authentication](https://bunny.net/docs/stream/authentication).
 - Optional: the CDN hostname and Pull Zone ID for the library's pull zone.
+
+![The API page of a Bunny video library, with the Video library ID and API Key fields](/images/integrations/bunny-stream-03-api-key.jpg)
+
+*In Bunny, the library's **API** page has the **Video library ID**, the **CDN hostname** and the **API Key**. The values are hidden here.*
 
 ## Connection fields
 
